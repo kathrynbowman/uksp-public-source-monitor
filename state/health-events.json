@@ -1,5 +1,25 @@
 [
   {
+    "id": "e9812bf76b54f10bb627614b",
+    "kind": "failure",
+    "state_code": "WI",
+    "source_id": "SRC-WEB-WI",
+    "source_url": "https://dsps.wi.gov/rules-statutes/pending-rules/",
+    "observed_at": "2026-11-29T13:27:36+00:00",
+    "error": "HTTPSConnectionPool(host='dsps.wi.gov', port=443): Max retries exceeded with url: /rules-statutes/pending-rules/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dsps.wi.gov', port=443) at 0x7ef2e3a35f70>, 'Connection to dsps.wi.gov timed out. (connect timeout=8)'))",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "4f5e54eb24a2e8a748afb015",
+    "kind": "failure",
+    "state_code": "PA",
+    "source_id": "SRC-WEB-PA",
+    "source_url": "https://pacodeandbulletin.gov/",
+    "observed_at": "2026-11-29T13:27:36+00:00",
+    "error": "HTTPSConnectionPool(host='pacodeandbulletin.gov', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='pacodeandbulletin.gov', port=443): Failed to resolve 'pacodeandbulletin.gov' ([Errno -3] Temporary failure in name resolution)\"))",
+    "consecutive_failures": 1
+  },
+  {
     "id": "e355568048b819786937abb6",
     "kind": "restored",
     "state_code": "SD",
