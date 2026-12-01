@@ -1,5 +1,13 @@
 [
   {
+    "id": "23e61a3ba448272d1aa835b2",
+    "observed_at": "2026-12-01T02:37:29+00:00",
+    "previous_sha256": "0fbe389fceb66f7861971fc079d8aae0742f3ec1ad523aaf097e761e1df4a189",
+    "current_sha256": "c5d65239249359c30ffb04a096484acf7f3b9b6bc9dd344d950bdad1c28b4210",
+    "diff": "--- previous\n+++ current\n@@ -10,6 +10,7 @@\n Accounting Examining Board\n Current Published Document\n Current Status\n+Accy 2\n A-E Examining Board Pending Rules\n Current Published Document\n Current Status\n@@ -184,7 +185,7 @@\n SS 027-26: SPS 85 to 87 - Real Property Appraiser Qualification Criteria\n Drafting Emergency Rule\n SS 090-24: SPS 180 to 183 - Licensed Midwives Comprehensive Review\n-Drafting Rule\n+EIA Comment Period\n SS 035-25: SPS 302, 305, 316, 318, 321, 362, 366, 381, and 382 - Conveyance Safety Code Comprehensive Review\n Drafting Rule\n SS 045-26: SPS 302, 305, and 383 - POWTS Maintainer Credentials",
+    "summary": "Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-01T02:37:29+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -10,6 +10,7 @@\n Accounting Examining Board\n Current Published Document\n Current Status\n+Accy 2\n A-E Examining Board Pending Rules\n Current Published Document\n Current Status\n@@ -184,7 +185,7 @@\n SS 027-26: SPS 85 to 87 - Real Property Appraiser Qualification Criteria\n Drafting Emergency Rule\n SS 090-24: SPS 180 to 183 - Licensed Midwives Comprehensive Review\n-Drafting Rule\n+EIA Comment Period\n SS 035-25: SPS 302, 305, 316, 318, 321, 362, 366, 381, and 382 - Conveyance Safety Code Comprehensive Review\n Drafting Rule\n SS 045-26: SPS 302, 305, and 383 - POWTS Maintainer Credentials"
+  },
+  {
     "id": "6682c68045fc06e38db90e74",
     "observed_at": "2026-11-17T13:37:08+00:00",
     "previous_sha256": "9c32d0052ca586403f7c1bdc32d523f45d72e171f10aea5b5a7931241cd32c5c",

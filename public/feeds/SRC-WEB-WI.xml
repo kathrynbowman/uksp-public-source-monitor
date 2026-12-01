@@ -1,5 +1,23 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | WI</title><link>https://dsps.wi.gov/rules-statutes/pending-rules/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/6682c68045fc06e38db90e74.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-6682c68045fc06e38db90e74</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-11-17T13:37:08+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | WI</title><link>https://dsps.wi.gov/rules-statutes/pending-rules/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/23e61a3ba448272d1aa835b2.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-23e61a3ba448272d1aa835b2</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-01T02:37:29+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -10,6 +10,7 @@
+ Accounting Examining Board
+ Current Published Document
+ Current Status
++Accy 2
+ A-E Examining Board Pending Rules
+ Current Published Document
+ Current Status
+@@ -184,7 +185,7 @@
+ SS 027-26: SPS 85 to 87 - Real Property Appraiser Qualification Criteria
+ Drafting Emergency Rule
+ SS 090-24: SPS 180 to 183 - Licensed Midwives Comprehensive Review
+-Drafting Rule
++EIA Comment Period
+ SS 035-25: SPS 302, 305, 316, 318, 321, 362, 366, 381, and 382 - Conveyance Safety Code Comprehensive Review
+ Drafting Rule
+ SS 045-26: SPS 302, 305, and 383 - POWTS Maintainer Credentials</description><pubDate>Tue, 01 Dec 2026 02:37:29 GMT</pubDate></item><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/6682c68045fc06e38db90e74.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-6682c68045fc06e38db90e74</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-11-17T13:37:08+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -69,7 +69,7 @@
  SS 010-26 - DE 1, 3, and 5 - Scope of Practice for Dental Hygienist

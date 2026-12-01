@@ -1,5 +1,45 @@
 [
   {
+    "id": "f6c093b6b826885210aa0958",
+    "kind": "restored",
+    "state_code": "WI",
+    "source_id": "SRC-WEB-WI",
+    "source_url": "https://dsps.wi.gov/rules-statutes/pending-rules/",
+    "observed_at": "2026-12-01T02:37:30+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "17384a17bb5fbdaf3282b667",
+    "kind": "failure",
+    "state_code": "SC",
+    "source_id": "SRC-WEB-SC",
+    "source_url": "https://llr.sc.gov/bop/compoundupdates.aspx",
+    "observed_at": "2026-12-01T02:37:30+00:00",
+    "error": "HTTPSConnectionPool(host='llr.sc.gov', port=443): Max retries exceeded with url: /bop/compoundupdates.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='llr.sc.gov', port=443) at 0x79cb113b2870>, 'Connection to llr.sc.gov timed out. (connect timeout=8)'))",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "4821e026fe0452aa864ee709",
+    "kind": "restored",
+    "state_code": "PA",
+    "source_id": "SRC-WEB-PA",
+    "source_url": "https://pacodeandbulletin.gov/",
+    "observed_at": "2026-12-01T02:37:30+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "9800f247a6691c75b3eaf81a",
+    "kind": "restored",
+    "state_code": "AL",
+    "source_id": "SRC-WEB-AL",
+    "source_url": "https://albop.com/statutes-rules/",
+    "observed_at": "2026-12-01T02:37:30+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
     "id": "e9812bf76b54f10bb627614b",
     "kind": "failure",
     "state_code": "WI",

@@ -1,5 +1,13 @@
 [
   {
+    "id": "ee02bf0c03f2460c6a0d8c1f",
+    "observed_at": "2026-12-01T02:36:50+00:00",
+    "previous_sha256": "aa09085760ccac0f846419d7622c841a36731e8191f4170729dc19bcb0779d1d",
+    "current_sha256": "6726a4018dbdf5659e138593517b1158ed066ca5719932b6daefcc1b583a8a1c",
+    "diff": "--- previous\n+++ current\n@@ -114,6 +114,13 @@\n 11-02-2026 -\n Public Hearing\n at the Board office.\n+11-30-2026 - Submitted project to the La. Dept. of Justice's Occupational Licensing Review Program (OLRP) for review.\n+11-30-2026 -\n+2nd Report\n+submitted to the Joint Legislative Oversight Committee on Health & Welfare and the\n+Louisiana Register\n+.\n+11-30-2026 - Distributed electronic Notice of Rulemaking Activity.\n 2026-07 - Pharmacy Interns Professional Experience\n [Source:\n Regulatory Proposal 2026-C",
+    "summary": "Unverified content difference detected at https://www.pharmacy.la.gov/page/regulatory-projects on 2026-12-01T02:36:50+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -114,6 +114,13 @@\n 11-02-2026 -\n Public Hearing\n at the Board office.\n+11-30-2026 - Submitted project to the La. Dept. of Justice's Occupational Licensing Review Program (OLRP) for review.\n+11-30-2026 -\n+2nd Report\n+submitted to the Joint Legislative Oversight Committee on Health & Welfare and the\n+Louisiana Register\n+.\n+11-30-2026 - Distributed electronic Notice of Rulemaking Activity.\n 2026-07 - Pharmacy Interns Professional Experience\n [Source:\n Regulatory Proposal 2026-C"
+  },
+  {
     "id": "a0da37f9715262e51584f22c",
     "observed_at": "2026-11-20T13:36:34+00:00",
     "previous_sha256": "88ae5dedf48004955a6da1aa68afd6bcc240870fb22d036cbfdf7db407516d8c",

@@ -1,5 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | LA</title><link>https://www.pharmacy.la.gov/page/regulatory-projects</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] LA | SRC-WEB-LA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-LA/a0da37f9715262e51584f22c.html</link><guid isPermaLink="false">uksp-SRC-WEB-LA-a0da37f9715262e51584f22c</guid><description>Unverified content difference detected at https://www.pharmacy.la.gov/page/regulatory-projects on 2026-11-20T13:36:34+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | LA</title><link>https://www.pharmacy.la.gov/page/regulatory-projects</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] LA | SRC-WEB-LA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-LA/ee02bf0c03f2460c6a0d8c1f.html</link><guid isPermaLink="false">uksp-SRC-WEB-LA-ee02bf0c03f2460c6a0d8c1f</guid><description>Unverified content difference detected at https://www.pharmacy.la.gov/page/regulatory-projects on 2026-12-01T02:36:50+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -114,6 +114,13 @@
+ 11-02-2026 -
+ Public Hearing
+ at the Board office.
++11-30-2026 - Submitted project to the La. Dept. of Justice's Occupational Licensing Review Program (OLRP) for review.
++11-30-2026 -
++2nd Report
++submitted to the Joint Legislative Oversight Committee on Health &amp; Welfare and the
++Louisiana Register
++.
++11-30-2026 - Distributed electronic Notice of Rulemaking Activity.
+ 2026-07 - Pharmacy Interns Professional Experience
+ [Source:
+ Regulatory Proposal 2026-C</description><pubDate>Tue, 01 Dec 2026 02:36:50 GMT</pubDate></item><item><title>[Potential source change] LA | SRC-WEB-LA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-LA/a0da37f9715262e51584f22c.html</link><guid isPermaLink="false">uksp-SRC-WEB-LA-a0da37f9715262e51584f22c</guid><description>Unverified content difference detected at https://www.pharmacy.la.gov/page/regulatory-projects on 2026-11-20T13:36:34+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -73,6 +73,14 @@
  11-09-2026 - Submitted Insertion Order to the

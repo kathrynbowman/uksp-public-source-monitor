@@ -10,6 +10,7 @@ Pending Rules
 Accounting Examining Board
 Current Published Document
 Current Status
+Accy 2
 A-E Examining Board Pending Rules
 Current Published Document
 Current Status
@@ -184,7 +185,7 @@ Current Status
 SS 027-26: SPS 85 to 87 - Real Property Appraiser Qualification Criteria
 Drafting Emergency Rule
 SS 090-24: SPS 180 to 183 - Licensed Midwives Comprehensive Review
-Drafting Rule
+EIA Comment Period
 SS 035-25: SPS 302, 305, 316, 318, 321, 362, 366, 381, and 382 - Conveyance Safety Code Comprehensive Review
 Drafting Rule
 SS 045-26: SPS 302, 305, and 383 - POWTS Maintainer Credentials

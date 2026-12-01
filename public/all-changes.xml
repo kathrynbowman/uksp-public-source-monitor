@@ -1,5 +1,45 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WA | SRC-WEB-WA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WA/737ddcfe3c438c4ec8fdebaa.html</link><guid isPermaLink="false">uksp-SRC-WEB-WA-737ddcfe3c438c4ec8fdebaa</guid><description>Unverified content difference detected at https://leg.wa.gov/state-laws-and-rules/washington-state-register/ on 2026-11-28T13:26:15+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/23e61a3ba448272d1aa835b2.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-23e61a3ba448272d1aa835b2</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-01T02:37:29+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -10,6 +10,7 @@
+ Accounting Examining Board
+ Current Published Document
+ Current Status
++Accy 2
+ A-E Examining Board Pending Rules
+ Current Published Document
+ Current Status
+@@ -184,7 +185,7 @@
+ SS 027-26: SPS 85 to 87 - Real Property Appraiser Qualification Criteria
+ Drafting Emergency Rule
+ SS 090-24: SPS 180 to 183 - Licensed Midwives Comprehensive Review
+-Drafting Rule
++EIA Comment Period
+ SS 035-25: SPS 302, 305, 316, 318, 321, 362, 366, 381, and 382 - Conveyance Safety Code Comprehensive Review
+ Drafting Rule
+ SS 045-26: SPS 302, 305, and 383 - POWTS Maintainer Credentials</description><pubDate>Tue, 01 Dec 2026 02:37:29 GMT</pubDate></item><item><title>[Potential source change] MD | SRC-WEB-MD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MD/263f71e1c7d23f8aac26077c.html</link><guid isPermaLink="false">uksp-SRC-WEB-MD-263f71e1c7d23f8aac26077c</guid><description>Unverified content difference detected at https://regs.maryland.gov/ on 2026-12-01T02:36:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -19,7 +19,7 @@
+ Agency Meeting and Hearing Notices
+ Other documents considered to be in the public interest
+ Order Print and PDF Copies
+-The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of November 28, 2026. The text appearing here is not the official text. While this text has been prepared from data created and maintained by the Division of State Documents, only the printed or electronic version of the text obtained directly from the Division of State Documents is official, valid, and enforceable under Maryland law.
++The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of December 01, 2026. The text appearing here is not the offi</description><pubDate>Tue, 01 Dec 2026 02:36:51 GMT</pubDate></item><item><title>[Potential source change] LA | SRC-WEB-LA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-LA/ee02bf0c03f2460c6a0d8c1f.html</link><guid isPermaLink="false">uksp-SRC-WEB-LA-ee02bf0c03f2460c6a0d8c1f</guid><description>Unverified content difference detected at https://www.pharmacy.la.gov/page/regulatory-projects on 2026-12-01T02:36:50+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -114,6 +114,13 @@
+ 11-02-2026 -
+ Public Hearing
+ at the Board office.
++11-30-2026 - Submitted project to the La. Dept. of Justice's Occupational Licensing Review Program (OLRP) for review.
++11-30-2026 -
++2nd Report
++submitted to the Joint Legislative Oversight Committee on Health &amp; Welfare and the
++Louisiana Register
++.
++11-30-2026 - Distributed electronic Notice of Rulemaking Activity.
+ 2026-07 - Pharmacy Interns Professional Experience
+ [Source:
+ Regulatory Proposal 2026-C</description><pubDate>Tue, 01 Dec 2026 02:36:50 GMT</pubDate></item><item><title>[Potential source change] WA | SRC-WEB-WA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WA/737ddcfe3c438c4ec8fdebaa.html</link><guid isPermaLink="false">uksp-SRC-WEB-WA-737ddcfe3c438c4ec8fdebaa</guid><description>Unverified content difference detected at https://leg.wa.gov/state-laws-and-rules/washington-state-register/ on 2026-11-28T13:26:15+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -5,7 +5,7 @@
  Washington State Register
