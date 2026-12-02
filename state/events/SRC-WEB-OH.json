@@ -1,5 +1,13 @@
 [
   {
+    "id": "bf08ea43640ac0e60ea90055",
+    "observed_at": "2026-12-02T10:59:40+00:00",
+    "previous_sha256": "3c404968964d7d2040da3f7865bee2c01af3403ee4c54038ef25e9a2de6943a7",
+    "current_sha256": "93ba1e55c9d3aade01d299ef7a14645b50bb0f402501f704d6f4e574469208c2",
+    "diff": "--- previous\n+++ current\n@@ -20,6 +20,8 @@\n legislatively mandated five-year review date. The Committee also proposes changes to current\n rules as well as reviews and approves changes proposed by the Board.\n The Rules Review Committee meets virtually and the agendas can be found in this section.\n+Agenda - Rules Review Committee Meeting\n+(1.29.2027)\n Common Sense Initiative\n The Common Sense Initiative was established by Executive Order 2011-01K and placed within the Office of the Lieutenant Governor. Under the CSI, state agencies, including the Ohio Board of Pharmacy,\n are required to draft rules in collaboration with stakeholders, assess and justify an adverse impact on the business community (as defined by SB 2 of the 129th General Assembly), and provide",
+    "summary": "Unverified content difference detected at https://pharmacy.ohio.gov/LawsRules/ProposedRules on 2026-12-02T10:59:40+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -20,6 +20,8 @@\n legislatively mandated five-year review date. The Committee also proposes changes to current\n rules as well as reviews and approves changes proposed by the Board.\n The Rules Review Committee meets virtually and the agendas can be found in this section.\n+Agenda - Rules Review Committee Meeting\n+(1.29.2027)\n Common Sense Initiative\n The Common Sense Initiative was established by Executive Order 2011-01K and placed within the Office of the Lieutenant Governor. Under the CSI, state agencies, including the Ohio Board of Pharmacy,\n are required to draft rules in collaboration with stakeholders, assess and justify an adverse impact on the business community (as defined by SB 2 of the 129th General Assembly), and provide"
+  },
+  {
     "id": "3bac2e1e61668efffa0f5205",
     "observed_at": "2026-11-26T13:43:49+00:00",
     "previous_sha256": "27e2bfba7dcc624b8b4c2d19c524a8898299c8c5d1fccb3c8cb0d73a93be344e",

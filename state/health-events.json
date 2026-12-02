@@ -1,5 +1,15 @@
 [
   {
+    "id": "24e9090cdfb8b0416a25c822",
+    "kind": "restored",
+    "state_code": "SC",
+    "source_id": "SRC-WEB-SC",
+    "source_url": "https://llr.sc.gov/bop/compoundupdates.aspx",
+    "observed_at": "2026-12-02T10:59:48+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
     "id": "f6c093b6b826885210aa0958",
     "kind": "restored",
     "state_code": "WI",

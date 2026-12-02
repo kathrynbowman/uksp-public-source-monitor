@@ -1,5 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/23e61a3ba448272d1aa835b2.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-23e61a3ba448272d1aa835b2</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-01T02:37:29+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/127a6e083dfe7b8da334f714.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-127a6e083dfe7b8da334f714</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-02T10:59:47+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -1,3 +1,4 @@
++SYSTEM MAINTENANCE: Please note that LicensE will be offline for scheduled maintenance starting at 6:00 p.m. on Wednesday, December 2, 2026. LicensE will be back online once maintenance is completed, which is expected later that same evening.
+ General
+ Pending Rules
+ Review upcoming information and status updates on rule projects.</description><pubDate>Wed, 02 Dec 2026 10:59:47 GMT</pubDate></item><item><title>[Potential source change] UT | SRC-WEB-UT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-UT/61f806e0b16b18fce6c6a8ed.html</link><guid isPermaLink="false">uksp-SRC-WEB-UT-61f806e0b16b18fce6c6a8ed</guid><description>Unverified content difference detected at https://rules.utah.gov/publications/utah-state-bulletin/ on 2026-12-02T10:59:44+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -23,6 +23,8 @@
+ Utah State Bulletin
+ are archived and available for reference, research, or recordkeeping.
+ The 2026 issues of the Bulletin are available in PDF (official) format.
++Vol. 2026, No. 23 (12/01/2026) PDF
++MD5 Hash: 324a4fd5bfde9940b95df35ffe4012ee
+ Vol. 2026, No. 22 (11/15/2026) PDF
+ MD5 Hash: 802491980894bee4fa0c5a5407d22459
+ Vol. 2026, No. 21 (11/01/2026) PDF</description><pubDate>Wed, 02 Dec 2026 10:59:44 GMT</pubDate></item><item><title>[Potential source change] OH | SRC-WEB-OH</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OH/bf08ea43640ac0e60ea90055.html</link><guid isPermaLink="false">uksp-SRC-WEB-OH-bf08ea43640ac0e60ea90055</guid><description>Unverified content difference detected at https://pharmacy.ohio.gov/LawsRules/ProposedRules on 2026-12-02T10:59:40+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -20,6 +20,8 @@
+ legislatively mandated five-year review date. The Committee also proposes changes to current
+ rules as well as reviews and approves changes proposed by the Board.
+ The Rules Review Committee meets virtually and the agendas can be found in this section.
++Agenda - Rules Review Committee Meeting
++(1.29.2027)
+ Common Sense Initiative
+ The Common Sense Initiative was established by Executive Order 2011-01K and placed within the Office of the Lieutenant Governor. Under the CSI, state agencies, including the Ohio Board of Pharmacy,
+ are required to draft rules in collaboration with stakeholders, assess and justify an adverse impact on the business community (as defined by SB 2 of the 129th General Assembly), and provide</description><pubDate>Wed, 02 Dec 2026 10:59:40 GMT</pubDate></item><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/23e61a3ba448272d1aa835b2.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-23e61a3ba448272d1aa835b2</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-01T02:37:29+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -10,6 +10,7 @@
  Accounting Examining Board

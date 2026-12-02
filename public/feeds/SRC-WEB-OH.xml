@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | OH</title><link>https://pharmacy.ohio.gov/LawsRules/ProposedRules</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] OH | SRC-WEB-OH</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OH/3bac2e1e61668efffa0f5205.html</link><guid isPermaLink="false">uksp-SRC-WEB-OH-3bac2e1e61668efffa0f5205</guid><description>Unverified content difference detected at https://pharmacy.ohio.gov/LawsRules/ProposedRules on 2026-11-26T13:43:49+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | OH</title><link>https://pharmacy.ohio.gov/LawsRules/ProposedRules</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] OH | SRC-WEB-OH</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OH/bf08ea43640ac0e60ea90055.html</link><guid isPermaLink="false">uksp-SRC-WEB-OH-bf08ea43640ac0e60ea90055</guid><description>Unverified content difference detected at https://pharmacy.ohio.gov/LawsRules/ProposedRules on 2026-12-02T10:59:40+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -20,6 +20,8 @@
+ legislatively mandated five-year review date. The Committee also proposes changes to current
+ rules as well as reviews and approves changes proposed by the Board.
+ The Rules Review Committee meets virtually and the agendas can be found in this section.
++Agenda - Rules Review Committee Meeting
++(1.29.2027)
+ Common Sense Initiative
+ The Common Sense Initiative was established by Executive Order 2011-01K and placed within the Office of the Lieutenant Governor. Under the CSI, state agencies, including the Ohio Board of Pharmacy,
+ are required to draft rules in collaboration with stakeholders, assess and justify an adverse impact on the business community (as defined by SB 2 of the 129th General Assembly), and provide</description><pubDate>Wed, 02 Dec 2026 10:59:40 GMT</pubDate></item><item><title>[Potential source change] OH | SRC-WEB-OH</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OH/3bac2e1e61668efffa0f5205.html</link><guid isPermaLink="false">uksp-SRC-WEB-OH-3bac2e1e61668efffa0f5205</guid><description>Unverified content difference detected at https://pharmacy.ohio.gov/LawsRules/ProposedRules on 2026-11-26T13:43:49+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -25,16 +25,13 @@
  are required to draft rules in collaboration with stakeholders, assess and justify an adverse impact on the business community (as defined by SB 2 of the 129th General Assembly), and provide

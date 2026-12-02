@@ -1,5 +1,13 @@
 [
   {
+    "id": "127a6e083dfe7b8da334f714",
+    "observed_at": "2026-12-02T10:59:47+00:00",
+    "previous_sha256": "c5d65239249359c30ffb04a096484acf7f3b9b6bc9dd344d950bdad1c28b4210",
+    "current_sha256": "8f86f98a13245c5de95826e5a7caf2c1055bd3d5ced97a0c7a1a89439686a006",
+    "diff": "--- previous\n+++ current\n@@ -1,3 +1,4 @@\n+SYSTEM MAINTENANCE: Please note that LicensE will be offline for scheduled maintenance starting at 6:00 p.m. on Wednesday, December 2, 2026. LicensE will be back online once maintenance is completed, which is expected later that same evening.\n General\n Pending Rules\n Review upcoming information and status updates on rule projects.",
+    "summary": "Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-02T10:59:47+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -1,3 +1,4 @@\n+SYSTEM MAINTENANCE: Please note that LicensE will be offline for scheduled maintenance starting at 6:00 p.m. on Wednesday, December 2, 2026. LicensE will be back online once maintenance is completed, which is expected later that same evening.\n General\n Pending Rules\n Review upcoming information and status updates on rule projects."
+  },
+  {
     "id": "23e61a3ba448272d1aa835b2",
     "observed_at": "2026-12-01T02:37:29+00:00",
     "previous_sha256": "0fbe389fceb66f7861971fc079d8aae0742f3ec1ad523aaf097e761e1df4a189",
