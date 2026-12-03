@@ -1,5 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | NY</title><link>https://dos.ny.gov/state-register</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/05950fec162517ea80d65040.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-05950fec162517ea80d65040</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-11-25T13:45:08+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | NY</title><link>https://dos.ny.gov/state-register</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/1a24939a335c79e2f953f239.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-1a24939a335c79e2f953f239</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-12-03T15:08:46+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -1,6 +1,6 @@
+ State Register
+ State Register
+-The November 25, 2026/Vol. XLVIII, Issue 47 of the State Register is now available.
++The December 2, 2026/Vol. XLVIII, Issue 48 of the State Register is now available.
+ see the latest
+ Overview
+ The Division of Administrative Rules provides vital web and publication services to all of the divisions within the Department of State as well as supporting New York's rule making process. DAR produces the weekly State Register that provides information on the rule making activities of state agencies. The division also is the official compiler of state agency rules and regulations (NYCRR) and it publishes information on the Great Seal of New York, the State Constitution, and other official state documents.
+@@ -41,8 +41,10 @@
+ 2017
+ 2016
+ 2015
+-664
++665
+ results found
++State Rules
++December 2, 2026/Vol. XLVIII, Issue 48
+ 20</description><pubDate>Thu, 03 Dec 2026 15:08:46 GMT</pubDate></item><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/05950fec162517ea80d65040.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-05950fec162517ea80d65040</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-11-25T13:45:08+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -1,8 +1,7 @@
  State Register

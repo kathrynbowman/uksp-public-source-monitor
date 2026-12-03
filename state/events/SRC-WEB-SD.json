@@ -1,5 +1,13 @@
 [
   {
+    "id": "aa60f6388d8ce1796daad202",
+    "observed_at": "2026-12-03T15:08:51+00:00",
+    "previous_sha256": "eef99b8c2cda2d06e6dd51273894e2eee516952abbd6e82b42b2dfab42114c1b",
+    "current_sha256": "fb7dacb3a65da14d63adfd3cb882e9c7ad41c2371bd5b4ed805ef315c8500bdb",
+    "diff": "--- previous\n+++ current\n@@ -68,7 +68,6 @@\n Department of Social Services\n Department of Tourism\n Department of Transportation\n-(1)\n Department of Tribal Relations\n Department of Veterans Affairs\n Public Utilities Commission",
+    "summary": "Unverified content difference detected at https://rules.sd.gov/ on 2026-12-03T15:08:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -68,7 +68,6 @@\n Department of Social Services\n Department of Tourism\n Department of Transportation\n-(1)\n Department of Tribal Relations\n Department of Veterans Affairs\n Public Utilities Commission"
+  },
+  {
     "id": "acce529731f407b8cf0c0fe0",
     "observed_at": "2026-11-23T13:45:02+00:00",
     "previous_sha256": "455db3aa095be5d4e8cc77d86fea28ec2a206f7af39266d60f24994d865d19ad",

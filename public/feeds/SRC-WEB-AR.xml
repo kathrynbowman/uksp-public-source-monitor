@@ -1,2 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | AR</title><link>https://healthy.arkansas.gov/boards-commissions/boards/pharmacy-arkansas-state-board/asbp-licensee-information/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language></channel></rss>
+<rss version="2.0"><channel><title>UKSP unverified source changes | AR</title><link>https://healthy.arkansas.gov/boards-commissions/boards/pharmacy-arkansas-state-board/asbp-licensee-information/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] AR | SRC-WEB-AR</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-AR/125665dd61b8d06a77362be9.html</link><guid isPermaLink="false">uksp-SRC-WEB-AR-125665dd61b8d06a77362be9</guid><description>Unverified content difference detected at https://healthy.arkansas.gov/boards-commissions/boards/pharmacy-arkansas-state-board/asbp-licensee-information/ on 2026-12-03T15:08:26+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -39,7 +39,7 @@
+ t
+ Rules Pertaining to Arkansas Prescription Drug Monitoring Program
+ Law Reviews
+-The YouTube video link below is a review of the rules that the Board of Pharmacy Director, John Clay Kirtley gave to the in-state pharmacy school students before they sat for the law exam. This was recorded before the codification of the rules and references the regulations in the old format.
++The YouTube video link below is a review of the rules that the Board of Pharmacy Director, John Clay Kirtley gave to the in-state pharmacy school students before they sat for the law exam.
+ Law Exam
+ No results found.
+ No results found.</description><pubDate>Thu, 03 Dec 2026 15:08:26 GMT</pubDate></item></channel></rss>

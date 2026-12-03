@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "125665dd61b8d06a77362be9",
+    "observed_at": "2026-12-03T15:08:26+00:00",
+    "previous_sha256": "298b749c5811b10196481a005f420a7003cd3f613e0502c6831ab4279620901e",
+    "current_sha256": "edcb0c9db16ce3430a4adf3421cd7439bc70f58a627f4457cd2fb2e570f645f6",
+    "diff": "--- previous\n+++ current\n@@ -39,7 +39,7 @@\n t\n Rules Pertaining to Arkansas Prescription Drug Monitoring Program\n Law Reviews\n-The YouTube video link below is a review of the rules that the Board of Pharmacy Director, John Clay Kirtley gave to the in-state pharmacy school students before they sat for the law exam. This was recorded before the codification of the rules and references the regulations in the old format.\n+The YouTube video link below is a review of the rules that the Board of Pharmacy Director, John Clay Kirtley gave to the in-state pharmacy school students before they sat for the law exam.\n Law Exam\n No results found.\n No results found.",
+    "summary": "Unverified content difference detected at https://healthy.arkansas.gov/boards-commissions/boards/pharmacy-arkansas-state-board/asbp-licensee-information/ on 2026-12-03T15:08:26+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -39,7 +39,7 @@\n t\n Rules Pertaining to Arkansas Prescription Drug Monitoring Program\n Law Reviews\n-The YouTube video link below is a review of the rules that the Board of Pharmacy Director, John Clay Kirtley gave to the in-state pharmacy school students before they sat for the law exam. This was recorded before the codification of the rules and references the regulations in the old format.\n+The YouTube video link below is a review of the rules that the Board of Pharmacy Director, John Clay Kirtley gave to the in-state pharmacy school students before they sat for the law exam.\n Law Exam\n No results found.\n No results found."
+  }
+]

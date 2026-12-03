@@ -1,5 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | SD</title><link>https://rules.sd.gov/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] SD | SRC-WEB-SD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-SD/acce529731f407b8cf0c0fe0.html</link><guid isPermaLink="false">uksp-SRC-WEB-SD-acce529731f407b8cf0c0fe0</guid><description>Unverified content difference detected at https://rules.sd.gov/ on 2026-11-23T13:45:02+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | SD</title><link>https://rules.sd.gov/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] SD | SRC-WEB-SD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-SD/aa60f6388d8ce1796daad202.html</link><guid isPermaLink="false">uksp-SRC-WEB-SD-aa60f6388d8ce1796daad202</guid><description>Unverified content difference detected at https://rules.sd.gov/ on 2026-12-03T15:08:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -68,7 +68,6 @@
+ Department of Social Services
+ Department of Tourism
+ Department of Transportation
+-(1)
+ Department of Tribal Relations
+ Department of Veterans Affairs
+ Public Utilities Commission</description><pubDate>Thu, 03 Dec 2026 15:08:51 GMT</pubDate></item><item><title>[Potential source change] SD | SRC-WEB-SD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-SD/acce529731f407b8cf0c0fe0.html</link><guid isPermaLink="false">uksp-SRC-WEB-SD-acce529731f407b8cf0c0fe0</guid><description>Unverified content difference detected at https://rules.sd.gov/ on 2026-11-23T13:45:02+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -64,7 +64,7 @@
  Department of Military
