@@ -1,5 +1,85 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] SD | SRC-WEB-SD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-SD/aa60f6388d8ce1796daad202.html</link><guid isPermaLink="false">uksp-SRC-WEB-SD-aa60f6388d8ce1796daad202</guid><description>Unverified content difference detected at https://rules.sd.gov/ on 2026-12-03T15:08:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] SD | SRC-WEB-SD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-SD/a053265eecb65f0bce779036.html</link><guid isPermaLink="false">uksp-SRC-WEB-SD-a053265eecb65f0bce779036</guid><description>Unverified content difference detected at https://rules.sd.gov/ on 2026-12-04T20:59:39+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -54,7 +54,6 @@
+ Department of Corrections
+ Department of Education
+ Department of Game, Fish &amp; Parks
+-(1)
+ Governor's Office of Economic Development
+ (13)
+ Department of Health</description><pubDate>Fri, 04 Dec 2026 20:59:39 GMT</pubDate></item><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/07976c9c17731956d768c407.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-07976c9c17731956d768c407</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-04T20:59:38+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -6,8 +6,8 @@
+ VIEW CURRENT ISSUE
+ of the
+ BULLETIN
+-Volume 56 Number 48
+-Saturday, November 28, 2026
++Volume 56 Number 49
++Saturday, December 5, 2026
+ BROWSE
+ CODE
+ Select a Title
+@@ -149,6 +149,8 @@
+ - Pages 7505-7584
+ Number 48 - November 28, 2026
+ - Pages 7585-7706
++Number 49 - December 5, 2026
++- Pages 7707-7818
+ Volume 55
+ Number 1 - January 4, 2025
+ - Pages 1-230</description><pubDate>Fri, 04 Dec 2026 20:59:38 GMT</pubDate></item><item><title>[Potential source change] MD | SRC-WEB-MD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MD/9e2893101bc4deec115ade51.html</link><guid isPermaLink="false">uksp-SRC-WEB-MD-9e2893101bc4deec115ade51</guid><description>Unverified content difference detected at https://regs.maryland.gov/ on 2026-12-04T20:59:30+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -19,7 +19,7 @@
+ Agency Meeting and Hearing Notices
+ Other documents considered to be in the public interest
+ Order Print and PDF Copies
+-The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of December 03, 2026. The text appearing here is not the official text. While this text has been prepared from data created and maintained by the Division of State Documents, only the printed or electronic version of the text obtained directly from the Division of State Documents is official, valid, and enforceable under Maryland law.
++The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of December 04, 2026. The text appearing here is not the offi</description><pubDate>Fri, 04 Dec 2026 20:59:30 GMT</pubDate></item><item><title>[Potential source change] IL | SRC-WEB-IL</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-IL/25bb401b9c1388eb56a76875.html</link><guid isPermaLink="false">uksp-SRC-WEB-IL-25bb401b9c1388eb56a76875</guid><description>Unverified content difference detected at https://idfpr.illinois.gov/profs/rules/proprules.html on 2026-12-04T20:59:26+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -10,6 +10,10 @@
+ 38 IAC 1032 – Digital Asset Kiosks Act
+ 1st Notice at 50 Ill. Register 6771
+ Division of Financial Institutions Proposed Changes &amp; Updates to Acts &amp; Rules
++38 IAC 110 – Consumer Installment Loan Act
++1st Notice December 2nd at 50 Ill. Reg. 16301
++38 IAC 160 – Sales Finance Agency Act
++1st Notice December 2nd at 50 Ill. Reg. 16312
+ 38 IAC 170 (Consumer Legal Funding Act)
+ 1st Notice at 49 Ill. Register 3743 (March 28, 2025)
+ 38 IAC 185 – Credit Union Community Reinvestment
+@@ -19,8 +23,12 @@
+ 1st Notice at 49 Ill. Register 1664 (Feb. 14, 2025)
+ 68 IAC 1220 (Illinois Dental Practice Act)
+ 1st Notice at 49 Ill. Register 15746 (Dec. 19, 2025)
++68 IAC 1255 – Register Interior Designers Act
++1st Notice December 2nd at 50 Ill. Reg. 16324
+ 68 IAC 1291 (Cannabis Regulation and Tax Act)
+ 1st Notice at 49 Ill. Register 15784 (Dec. 19, 2025)
++68 IAC 1420 </description><pubDate>Fri, 04 Dec 2026 20:59:26 GMT</pubDate></item><item><title>[Potential source change] CO | SRC-WEB-CO</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CO/db6cf4dc3a898dfcf53f0af8.html</link><guid isPermaLink="false">uksp-SRC-WEB-CO-db6cf4dc3a898dfcf53f0af8</guid><description>Unverified content difference detected at https://www.sos.state.co.us/CCR/Welcome.do on 2026-12-04T20:59:22+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -17,7 +17,7 @@
+ Notices of rulemaking, proposed rules, new and amended rules, and Attorney General rules opinions are published twice monthly
+ in the companion publication, the Colorado Register.
+ The Code of Colorado Regulations is current with administrative rules effective on or before
+-10/08/2026.
++10/14/2026.
+ Search
+ - to get a rule PDF.
+ Browse</description><pubDate>Fri, 04 Dec 2026 20:59:22 GMT</pubDate></item><item><title>[Potential source change] AZ | SRC-WEB-AZ</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-AZ/39579bd99891972b716d057a.html</link><guid isPermaLink="false">uksp-SRC-WEB-AZ-39579bd99891972b716d057a</guid><description>Unverified content difference detected at https://apps.azsos.gov/public_services/register/2026/contents.htm on 2026-12-04T20:59:20+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -28,6 +28,10 @@
+ Issue
+ Date
+ Pages
++Authenticated PDF
++Issue 49
++Friday, December 4, 2026
++p. 3093-3206
+ Authenticated PDF
+ Issue 48
+ Friday, November 27, 2026</description><pubDate>Fri, 04 Dec 2026 20:59:20 GMT</pubDate></item><item><title>[Potential source change] SD | SRC-WEB-SD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-SD/aa60f6388d8ce1796daad202.html</link><guid isPermaLink="false">uksp-SRC-WEB-SD-aa60f6388d8ce1796daad202</guid><description>Unverified content difference detected at https://rules.sd.gov/ on 2026-12-03T15:08:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -68,7 +68,6 @@
  Department of Social Services
