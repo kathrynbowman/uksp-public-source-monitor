@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-SD",
   "state_code": "SD",
   "official_url": "https://rules.sd.gov/",
-  "last_checked_utc": "2026-12-04T20:59:39+00:00",
-  "status": "POTENTIAL_CHANGE",
-  "last_success_utc": "2026-12-04T20:59:39+00:00",
+  "last_checked_utc": "2026-12-05T20:41:56+00:00",
+  "status": "UNCHANGED",
+  "last_success_utc": "2026-12-05T20:41:56+00:00",
   "last_sha256": "fbf36dd191b41f3fc8908b558259fdaed682dfeb1cb97eae985f4e599d57d598",
   "last_error": null,
   "consecutive_failures": 0
