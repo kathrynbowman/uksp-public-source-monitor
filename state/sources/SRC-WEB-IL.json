@@ -2,10 +2,10 @@
   "source_id": "SRC-WEB-IL",
   "state_code": "IL",
   "official_url": "https://idfpr.illinois.gov/profs/rules/proprules.html",
-  "last_checked_utc": "2026-12-05T20:41:43+00:00",
+  "last_checked_utc": "2026-12-06T20:43:13+00:00",
   "status": "UNCHANGED",
   "last_error": null,
   "consecutive_failures": 0,
-  "last_success_utc": "2026-12-05T20:41:43+00:00",
+  "last_success_utc": "2026-12-06T20:43:13+00:00",
   "last_sha256": "d9648a03022a599e8cf0462f70a0f307a0d5d92d95115980fd04de2aca975ec7"
 }

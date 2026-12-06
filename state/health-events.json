@@ -1,5 +1,15 @@
 [
   {
+    "id": "a8f9fb19b928027621b1799b",
+    "kind": "failure",
+    "state_code": "WI",
+    "source_id": "SRC-WEB-WI",
+    "source_url": "https://dsps.wi.gov/rules-statutes/pending-rules/",
+    "observed_at": "2026-12-06T20:43:48+00:00",
+    "error": "HTTPSConnectionPool(host='dsps.wi.gov', port=443): Max retries exceeded with url: /rules-statutes/pending-rules/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dsps.wi.gov', port=443) at 0x720eb6ac8290>, 'Connection to dsps.wi.gov timed out. (connect timeout=8)'))",
+    "consecutive_failures": 1
+  },
+  {
     "id": "24e9090cdfb8b0416a25c822",
     "kind": "restored",
     "state_code": "SC",
