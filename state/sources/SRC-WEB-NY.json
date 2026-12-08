@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-NY",
   "state_code": "NY",
   "official_url": "https://dos.ny.gov/state-register",
-  "last_checked_utc": "2026-12-06T20:43:25+00:00",
+  "last_checked_utc": "2026-12-08T02:18:40+00:00",
   "status": "UNCHANGED",
-  "last_success_utc": "2026-12-06T20:43:25+00:00",
+  "last_success_utc": "2026-12-08T02:18:40+00:00",
   "last_sha256": "f0f2fb07c5185ff299b229eb23b3746aac4fc49fe6cf70605982d63bfa5fda76",
   "last_error": null,
   "consecutive_failures": 0

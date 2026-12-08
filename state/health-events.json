@@ -1,5 +1,25 @@
 [
   {
+    "id": "72e6f1ea202c8805867850da",
+    "kind": "restored",
+    "state_code": "WI",
+    "source_id": "SRC-WEB-WI",
+    "source_url": "https://dsps.wi.gov/rules-statutes/pending-rules/",
+    "observed_at": "2026-12-08T02:18:49+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "c9ecac0375ce7753813e600b",
+    "kind": "failure",
+    "state_code": "HI",
+    "source_id": "SRC-WEB-HI",
+    "source_url": "https://cca.hawaii.gov/pvl/boards/pharmacy/statute_rules/",
+    "observed_at": "2026-12-08T02:18:49+00:00",
+    "error": "HTTPSConnectionPool(host='cca.hawaii.gov', port=443): Read timed out. (read timeout=20)",
+    "consecutive_failures": 1
+  },
+  {
     "id": "a8f9fb19b928027621b1799b",
     "kind": "failure",
     "state_code": "WI",
