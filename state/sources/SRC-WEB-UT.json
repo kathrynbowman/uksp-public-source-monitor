@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-UT",
   "state_code": "UT",
   "official_url": "https://rules.utah.gov/publications/utah-state-bulletin/",
-  "last_checked_utc": "2026-12-08T02:18:44+00:00",
+  "last_checked_utc": "2026-12-08T23:38:58+00:00",
   "status": "UNCHANGED",
-  "last_success_utc": "2026-12-08T02:18:44+00:00",
+  "last_success_utc": "2026-12-08T23:38:58+00:00",
   "last_sha256": "b1c1dc4300549c004fef93ff0b1bb48c8498f3b22130b12fa5f134bc213e5d0f",
   "last_error": null,
   "consecutive_failures": 0

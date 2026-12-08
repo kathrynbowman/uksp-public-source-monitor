@@ -1,2 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | MS</title><link>https://www.mbp.ms.gov/news/proposed-regulations</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language></channel></rss>
+<rss version="2.0"><channel><title>UKSP unverified source changes | MS</title><link>https://www.mbp.ms.gov/news/proposed-regulations</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] MS | SRC-WEB-MS</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MS/aa6bf710d7c266d1acef8b18.html</link><guid isPermaLink="false">uksp-SRC-WEB-MS-aa6bf710d7c266d1acef8b18</guid><description>Unverified content difference detected at https://www.mbp.ms.gov/news/proposed-regulations on 2026-12-08T23:38:26+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -5,4 +5,6 @@
+ Here
+ For Shared Services Article:
+ Click Here
+-We encourage all comments. Please email dscott@mbp.ms.gov.
++We encourage all comments. Please email
++[email protected]
++.</description><pubDate>Tue, 08 Dec 2026 23:38:26 GMT</pubDate></item></channel></rss>

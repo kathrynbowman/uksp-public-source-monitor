@@ -1,5 +1,35 @@
 [
   {
+    "id": "47f94e252ab9b0696ec1ae20",
+    "kind": "failure",
+    "state_code": "WA",
+    "source_id": "SRC-WEB-WA",
+    "source_url": "https://leg.wa.gov/state-laws-and-rules/washington-state-register/",
+    "observed_at": "2026-12-08T23:39:02+00:00",
+    "error": "HTTPSConnectionPool(host='leg.wa.gov', port=443): Max retries exceeded with url: /state-laws-and-rules/washington-state-register/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "cd54b81bab76924318d3ce97",
+    "kind": "failure",
+    "state_code": "SD",
+    "source_id": "SRC-WEB-SD",
+    "source_url": "https://rules.sd.gov/",
+    "observed_at": "2026-12-08T23:39:02+00:00",
+    "error": "HTTPSConnectionPool(host='rules.sd.gov', port=443): Read timed out. (read timeout=20)",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "5038c3c26587447cfbdf14b9",
+    "kind": "restored",
+    "state_code": "HI",
+    "source_id": "SRC-WEB-HI",
+    "source_url": "https://cca.hawaii.gov/pvl/boards/pharmacy/statute_rules/",
+    "observed_at": "2026-12-08T23:39:02+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
     "id": "72e6f1ea202c8805867850da",
     "kind": "restored",
     "state_code": "WI",

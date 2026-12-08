@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "aa6bf710d7c266d1acef8b18",
+    "observed_at": "2026-12-08T23:38:26+00:00",
+    "previous_sha256": "d4821ddf1466ea6ecb9f7a5b03a17ea4b5dbfb27755ae71aad38b620973eff30",
+    "current_sha256": "31fa23c2fb3405f39087c51b72300ed5b093c528564004cc9f66f57e9fab09c0",
+    "diff": "--- previous\n+++ current\n@@ -5,4 +5,6 @@\n Here\n For Shared Services Article:\n Click Here\n-We encourage all comments. Please email dscott@mbp.ms.gov.\n+We encourage all comments. Please email\n+[email protected]\n+.",
+    "summary": "Unverified content difference detected at https://www.mbp.ms.gov/news/proposed-regulations on 2026-12-08T23:38:26+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -5,4 +5,6 @@\n Here\n For Shared Services Article:\n Click Here\n-We encourage all comments. Please email dscott@mbp.ms.gov.\n+We encourage all comments. Please email\n+[email protected]\n+."
+  }
+]

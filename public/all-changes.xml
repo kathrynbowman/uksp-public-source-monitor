@@ -1,5 +1,58 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] CO | SRC-WEB-CO</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CO/4293db30b60c8071dcc2f30c.html</link><guid isPermaLink="false">uksp-SRC-WEB-CO-4293db30b60c8071dcc2f30c</guid><description>Unverified content difference detected at https://www.sos.state.co.us/CCR/Welcome.do on 2026-12-08T02:18:04+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/c646b1f0498ab32f16e6bd6e.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-c646b1f0498ab32f16e6bd6e</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-08T23:39:00+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -10,14 +10,13 @@
+ Accounting Examining Board
+ Current Published Document
+ Current Status
+-Accy 2
+ A-E Examining Board Pending Rules
+ Current Published Document
+ Current Status
+ SS 078-25: A-E 6 - Examination Requirements
+ Drafting Rule
+-SS 029-26: A-E 3 and 12 - Architects Continuing Education
+-EIA Comment Period
++CR 26-064: A-E 3 and 12 - Architects Continuing Education
++Public Hearing Scheduled
+ Athletic Trainers Affiliated Credentialing Board
+ Current Published Document
+ Current Status
+@@ -35,10 +34,6 @@
+ Controlled Substances Board
+ Current Published Document
+ Current Status
+-CR 26-032: CSB 2.013 - Scheduling Dipentylone
+-Rule Effective October 1, 2026
+-CR 26-034: CSB 2.014 - Scheduling 2 Synthetic Benzimidazole-Opioids
+-Rule Effective October 1, 2026
+ SS 023-26: CSB 2.015 -Scheduling 7 Synthetic Benzimidazole-Opioids
+ EIA Comment Period
+ SS 037-26: CSB 2.</description><pubDate>Tue, 08 Dec 2026 23:39:00 GMT</pubDate></item><item><title>[Potential source change] NM | SRC-WEB-NM</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NM/8cbc7a015ea08b9eb54b0ad5.html</link><guid isPermaLink="false">uksp-SRC-WEB-NM-8cbc7a015ea08b9eb54b0ad5</guid><description>Unverified content difference detected at https://www.srca.nm.gov/nmac-home/new-mexico-register/ on 2026-12-08T23:38:32+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -15,6 +15,8 @@
+ .
+ Online Issues
+ Volume XXXVII
++
++Volume XXXVII, Issue 23, December 8, 2026
+ 
+ Volume XXXVII, Issue 22, November 17, 2026
+ </description><pubDate>Tue, 08 Dec 2026 23:38:32 GMT</pubDate></item><item><title>[Potential source change] NE | SRC-WEB-NE</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NE/a0686fa4f4a3c38b853bb69d.html</link><guid isPermaLink="false">uksp-SRC-WEB-NE-a0686fa4f4a3c38b853bb69d</guid><description>Unverified content difference detected at https://dhhs.ne.gov/Pages/Upcoming-Public-Hearings.aspx on 2026-12-08T23:38:30+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -58,5 +58,26 @@
+ Interested persons may attend the hearing and provide verbal or written comments, or mail, fax, or email written comments, no later than the day of the hearing to: DHHS Legal Services, PO Box 95026, Lincoln, NE 68509-5026, (402) 742-2382 (fax) or dhhs.regulations@nebraska.gov, respectively.
+ A copy of the proposed changes is available online at http://www.sos.ne.gov, or by contacting DHHS at the mailing address or email above, or by phone at (402) 471-8417. The fiscal impact statement for these proposed changes may be obtained at the office of the Secretary of State, Regulations Division, 1201 N Street, Suite 120, Lincoln, NE 68508, or by calling (402) 471-2385.
+ Auxiliary aids or reasonable accommodations needed to participate in a hearing can be requested by calling (402) 471-8417. Individuals who are deaf or hard of hearing may call DHHS vi</description><pubDate>Tue, 08 Dec 2026 23:38:30 GMT</pubDate></item><item><title>[Potential source change] MS | SRC-WEB-MS</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MS/aa6bf710d7c266d1acef8b18.html</link><guid isPermaLink="false">uksp-SRC-WEB-MS-aa6bf710d7c266d1acef8b18</guid><description>Unverified content difference detected at https://www.mbp.ms.gov/news/proposed-regulations on 2026-12-08T23:38:26+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -5,4 +5,6 @@
+ Here
+ For Shared Services Article:
+ Click Here
+-We encourage all comments. Please email dscott@mbp.ms.gov.
++We encourage all comments. Please email
++[email protected]
++.</description><pubDate>Tue, 08 Dec 2026 23:38:26 GMT</pubDate></item><item><title>[Potential source change] CO | SRC-WEB-CO</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CO/4293db30b60c8071dcc2f30c.html</link><guid isPermaLink="false">uksp-SRC-WEB-CO-4293db30b60c8071dcc2f30c</guid><description>Unverified content difference detected at https://www.sos.state.co.us/CCR/Welcome.do on 2026-12-08T02:18:04+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -17,7 +17,7 @@
  Notices of rulemaking, proposed rules, new and amended rules, and Attorney General rules opinions are published twice monthly

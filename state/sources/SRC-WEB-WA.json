@@ -2,10 +2,10 @@
   "source_id": "SRC-WEB-WA",
   "state_code": "WA",
   "official_url": "https://leg.wa.gov/state-laws-and-rules/washington-state-register/",
-  "last_checked_utc": "2026-12-08T02:18:47+00:00",
-  "status": "UNCHANGED",
+  "last_checked_utc": "2026-12-08T23:39:00+00:00",
+  "status": "FAILED",
   "last_success_utc": "2026-12-08T02:18:47+00:00",
   "last_sha256": "07a4f626862b94850b7b4a1fc39bad467931ceacb8d9f4e187282a2d64e7110d",
-  "last_error": null,
-  "consecutive_failures": 0
+  "last_error": "HTTPSConnectionPool(host='leg.wa.gov', port=443): Max retries exceeded with url: /state-laws-and-rules/washington-state-register/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+  "consecutive_failures": 1
 }

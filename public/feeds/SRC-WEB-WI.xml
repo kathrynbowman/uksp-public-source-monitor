@@ -1,5 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | WI</title><link>https://dsps.wi.gov/rules-statutes/pending-rules/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/127a6e083dfe7b8da334f714.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-127a6e083dfe7b8da334f714</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-02T10:59:47+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | WI</title><link>https://dsps.wi.gov/rules-statutes/pending-rules/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/c646b1f0498ab32f16e6bd6e.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-c646b1f0498ab32f16e6bd6e</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-08T23:39:00+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -10,14 +10,13 @@
+ Accounting Examining Board
+ Current Published Document
+ Current Status
+-Accy 2
+ A-E Examining Board Pending Rules
+ Current Published Document
+ Current Status
+ SS 078-25: A-E 6 - Examination Requirements
+ Drafting Rule
+-SS 029-26: A-E 3 and 12 - Architects Continuing Education
+-EIA Comment Period
++CR 26-064: A-E 3 and 12 - Architects Continuing Education
++Public Hearing Scheduled
+ Athletic Trainers Affiliated Credentialing Board
+ Current Published Document
+ Current Status
+@@ -35,10 +34,6 @@
+ Controlled Substances Board
+ Current Published Document
+ Current Status
+-CR 26-032: CSB 2.013 - Scheduling Dipentylone
+-Rule Effective October 1, 2026
+-CR 26-034: CSB 2.014 - Scheduling 2 Synthetic Benzimidazole-Opioids
+-Rule Effective October 1, 2026
+ SS 023-26: CSB 2.015 -Scheduling 7 Synthetic Benzimidazole-Opioids
+ EIA Comment Period
+ SS 037-26: CSB 2.</description><pubDate>Tue, 08 Dec 2026 23:39:00 GMT</pubDate></item><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/127a6e083dfe7b8da334f714.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-127a6e083dfe7b8da334f714</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-02T10:59:47+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -1,3 +1,4 @@
 +SYSTEM MAINTENANCE: Please note that LicensE will be offline for scheduled maintenance starting at 6:00 p.m. on Wednesday, December 2, 2026. LicensE will be back online once maintenance is completed, which is expected later that same evening.
