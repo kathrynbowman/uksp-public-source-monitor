@@ -1,5 +1,48 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/c646b1f0498ab32f16e6bd6e.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-c646b1f0498ab32f16e6bd6e</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-08T23:39:00+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/b511d1063597c83f7536ea21.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-b511d1063597c83f7536ea21</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-12-10T03:21:13+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -1,6 +1,6 @@
+ State Register
+ State Register
+-The December 2, 2026/Vol. XLVIII, Issue 48 of the State Register is now available.
++The December 9, 2026/Vol. XLVIII, Issue 49 of the State Register is now available.
+ see the latest
+ Overview
+ The Division of Administrative Rules provides vital web and publication services to all of the divisions within the Department of State as well as supporting New York's rule making process. DAR produces the weekly State Register that provides information on the rule making activities of state agencies. The division also is the official compiler of state agency rules and regulations (NYCRR) and it publishes information on the Great Seal of New York, the State Constitution, and other official state documents.
+@@ -41,8 +41,10 @@
+ 2017
+ 2016
+ 2015
+-665
++666
+ results found
++2026
++December 9, 2026/Vol. XLVIII, Issue 49
+ State Rule</description><pubDate>Thu, 10 Dec 2026 03:21:13 GMT</pubDate></item><item><title>[Potential source change] CA | SRC-WEB-CA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CA/64f155611eaa2ba6f5068b4e.html</link><guid isPermaLink="false">uksp-SRC-WEB-CA-64f155611eaa2ba6f5068b4e</guid><description>Unverified content difference detected at https://pharmacy.ca.gov/laws_regs/pending_regs.shtml on 2026-12-10T03:20:47+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -1,7 +1,7 @@
+ Home
+ Laws and Regulations
+ Pending Regulations
+-Pending Regulations (Last Updated 11/24/2026)
++Pending Regulations (Last Updated 12/9/2026)
+ To promulgate a regulation, the board must follow the rulemaking procedures specified in the Administrative Procedures Act and regulations adopted by the Office of Administrative Law (OAL). The general process is summarized below (note: the board may stop pursuing a regulation at any point in the process):
+ Once the Board approves the initial proposed text, board staff prepare the initial rulemaking package that is submitted for pre-review and approval by the following agencies, a process that may take six months or longer:
+ Department of Consumer Affairs (DCA) – Legal Office,
+@@ -26,7 +26,7 @@
+ Chronology and Status
+ Board Approved Proposed Text for Rulemaking: April 29, 2026
+ 45–Day Comment Period: Octobe</description><pubDate>Thu, 10 Dec 2026 03:20:47 GMT</pubDate></item><item><title>[Potential source change] CO | SRC-WEB-CO</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CO/fe565dd36e1fcf1478c75932.html</link><guid isPermaLink="false">uksp-SRC-WEB-CO-fe565dd36e1fcf1478c75932</guid><description>Unverified content difference detected at https://www.sos.state.co.us/CCR/Welcome.do on 2026-12-10T03:20:47+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -17,7 +17,7 @@
+ Notices of rulemaking, proposed rules, new and amended rules, and Attorney General rules opinions are published twice monthly
+ in the companion publication, the Colorado Register.
+ The Code of Colorado Regulations is current with administrative rules effective on or before
+-10/31/2026.
++11/12/2026.
+ Search
+ - to get a rule PDF.
+ Browse</description><pubDate>Thu, 10 Dec 2026 03:20:47 GMT</pubDate></item><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/c646b1f0498ab32f16e6bd6e.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-c646b1f0498ab32f16e6bd6e</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-08T23:39:00+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -10,14 +10,13 @@
  Accounting Examining Board

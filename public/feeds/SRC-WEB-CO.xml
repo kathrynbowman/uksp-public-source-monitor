@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | CO</title><link>https://www.sos.state.co.us/CCR/Welcome.do</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] CO | SRC-WEB-CO</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CO/4293db30b60c8071dcc2f30c.html</link><guid isPermaLink="false">uksp-SRC-WEB-CO-4293db30b60c8071dcc2f30c</guid><description>Unverified content difference detected at https://www.sos.state.co.us/CCR/Welcome.do on 2026-12-08T02:18:04+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | CO</title><link>https://www.sos.state.co.us/CCR/Welcome.do</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] CO | SRC-WEB-CO</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CO/fe565dd36e1fcf1478c75932.html</link><guid isPermaLink="false">uksp-SRC-WEB-CO-fe565dd36e1fcf1478c75932</guid><description>Unverified content difference detected at https://www.sos.state.co.us/CCR/Welcome.do on 2026-12-10T03:20:47+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -17,7 +17,7 @@
+ Notices of rulemaking, proposed rules, new and amended rules, and Attorney General rules opinions are published twice monthly
+ in the companion publication, the Colorado Register.
+ The Code of Colorado Regulations is current with administrative rules effective on or before
+-10/31/2026.
++11/12/2026.
+ Search
+ - to get a rule PDF.
+ Browse</description><pubDate>Thu, 10 Dec 2026 03:20:47 GMT</pubDate></item><item><title>[Potential source change] CO | SRC-WEB-CO</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CO/4293db30b60c8071dcc2f30c.html</link><guid isPermaLink="false">uksp-SRC-WEB-CO-4293db30b60c8071dcc2f30c</guid><description>Unverified content difference detected at https://www.sos.state.co.us/CCR/Welcome.do on 2026-12-08T02:18:04+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -17,7 +17,7 @@
  Notices of rulemaking, proposed rules, new and amended rules, and Attorney General rules opinions are published twice monthly

@@ -1,5 +1,15 @@
 [
   {
+    "id": "2e0407328f2d44d31e975814",
+    "kind": "restored",
+    "state_code": "WA",
+    "source_id": "SRC-WEB-WA",
+    "source_url": "https://leg.wa.gov/state-laws-and-rules/washington-state-register/",
+    "observed_at": "2026-12-10T03:21:43+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
     "id": "47f94e252ab9b0696ec1ae20",
     "kind": "failure",
     "state_code": "WA",

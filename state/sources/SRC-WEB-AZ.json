@@ -2,10 +2,10 @@
   "source_id": "SRC-WEB-AZ",
   "state_code": "AZ",
   "official_url": "https://apps.azsos.gov/public_services/register/2026/contents.htm",
-  "last_checked_utc": "2026-12-08T23:38:12+00:00",
+  "last_checked_utc": "2026-12-10T03:20:47+00:00",
   "status": "UNCHANGED",
   "last_error": null,
   "consecutive_failures": 0,
-  "last_success_utc": "2026-12-08T23:38:12+00:00",
+  "last_success_utc": "2026-12-10T03:20:47+00:00",
   "last_sha256": "10442bb033f4ca542d6eca80310529169c27156236361e3b33923e9421216fa7"
 }

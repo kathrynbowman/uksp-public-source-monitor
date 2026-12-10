@@ -1,5 +1,13 @@
 [
   {
+    "id": "fe565dd36e1fcf1478c75932",
+    "observed_at": "2026-12-10T03:20:47+00:00",
+    "previous_sha256": "85a862ca736a3a61099fde3fa72d67077fc1f0def3e23d4db80c43c07bd68ce5",
+    "current_sha256": "66a4ff74906ddd04481c197185bb4a5af8cbc391c5c4f95cddc23f11caf337bc",
+    "diff": "--- previous\n+++ current\n@@ -17,7 +17,7 @@\n Notices of rulemaking, proposed rules, new and amended rules, and Attorney General rules opinions are published twice monthly\n in the companion publication, the Colorado Register.\n The Code of Colorado Regulations is current with administrative rules effective on or before\n-10/31/2026.\n+11/12/2026.\n Search\n - to get a rule PDF.\n Browse",
+    "summary": "Unverified content difference detected at https://www.sos.state.co.us/CCR/Welcome.do on 2026-12-10T03:20:47+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -17,7 +17,7 @@\n Notices of rulemaking, proposed rules, new and amended rules, and Attorney General rules opinions are published twice monthly\n in the companion publication, the Colorado Register.\n The Code of Colorado Regulations is current with administrative rules effective on or before\n-10/31/2026.\n+11/12/2026.\n Search\n - to get a rule PDF.\n Browse"
+  },
+  {
     "id": "4293db30b60c8071dcc2f30c",
     "observed_at": "2026-12-08T02:18:04+00:00",
     "previous_sha256": "cf7ef748dc3a22a1d7efbb73bf10608ed9f04a08e8e91bb1e9a3328be50278e0",

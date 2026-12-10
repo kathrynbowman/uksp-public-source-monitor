@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-NM",
   "state_code": "NM",
   "official_url": "https://www.srca.nm.gov/nmac-home/new-mexico-register/",
-  "last_checked_utc": "2026-12-08T23:38:32+00:00",
-  "status": "POTENTIAL_CHANGE",
-  "last_success_utc": "2026-12-08T23:38:32+00:00",
+  "last_checked_utc": "2026-12-10T03:21:12+00:00",
+  "status": "UNCHANGED",
+  "last_success_utc": "2026-12-10T03:21:12+00:00",
   "last_sha256": "04c28602be00d785453d0c48b33edbd08ccc27fa52b31ecaa7c764d38e78930b",
   "last_error": null,
   "consecutive_failures": 0
