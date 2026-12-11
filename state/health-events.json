@@ -1,5 +1,15 @@
 [
   {
+    "id": "49d4803bc06be344445233db",
+    "kind": "restored",
+    "state_code": "SD",
+    "source_id": "SRC-WEB-SD",
+    "source_url": "https://rules.sd.gov/",
+    "observed_at": "2026-12-11T05:59:11+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
     "id": "2e0407328f2d44d31e975814",
     "kind": "restored",
     "state_code": "WA",

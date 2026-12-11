@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-CA",
   "state_code": "CA",
   "official_url": "https://pharmacy.ca.gov/laws_regs/pending_regs.shtml",
-  "last_checked_utc": "2026-12-10T03:20:47+00:00",
-  "status": "POTENTIAL_CHANGE",
-  "last_success_utc": "2026-12-10T03:20:47+00:00",
+  "last_checked_utc": "2026-12-11T05:58:48+00:00",
+  "status": "UNCHANGED",
+  "last_success_utc": "2026-12-11T05:58:48+00:00",
   "last_sha256": "dcb5cc64ee532b529c831a9ff4ba2639de913a13a2dc037cd1e75b75ccb68519",
   "last_error": null,
   "consecutive_failures": 0

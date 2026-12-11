@@ -2,10 +2,10 @@
   "source_id": "SRC-WEB-MN",
   "state_code": "MN",
   "official_url": "https://mn.gov/boards/pharmacy/public/rulemaking.jsp",
-  "last_checked_utc": "2026-12-10T03:21:06+00:00",
-  "status": "UNCHANGED",
-  "last_success_utc": "2026-12-10T03:21:06+00:00",
-  "last_sha256": "4a26a12b6fc47a1e3539c250832595fb1f2f63ce09f72ff7b65eacc001bc643c",
+  "last_checked_utc": "2026-12-11T05:58:56+00:00",
+  "status": "POTENTIAL_CHANGE",
+  "last_success_utc": "2026-12-11T05:58:56+00:00",
+  "last_sha256": "38ded560267338ce4e3dca54d621bd09a290df9da96bfb7fb812973d73caab20",
   "last_error": null,
   "consecutive_failures": 0
 }

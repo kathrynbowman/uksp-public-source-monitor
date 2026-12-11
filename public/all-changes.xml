@@ -1,5 +1,37 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/b511d1063597c83f7536ea21.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-b511d1063597c83f7536ea21</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-12-10T03:21:13+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] OR | SRC-WEB-OR</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OR/f81c8f162d1c195b13a0b97b.html</link><guid isPermaLink="false">uksp-SRC-WEB-OR-f81c8f162d1c195b13a0b97b</guid><description>Unverified content difference detected at https://www.oregon.gov/pharmacy/Pages/Rulemaking-Information.aspx on 2026-12-11T05:59:03+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -15,16 +15,22 @@
+ Search Current Rules by Chapter Number or Name
+ Search Filings by Chapter Number or Name
+ Oregon Transparency
+-*The board has reserved the following dates for potential Rulemaking Hearings to be held in 2026
++*The board has reserved the following dates for potential Rulemaking Hearings to be held in 2027
+ :
+-January 22, 2026
+-May 26, 2026
+-November 24, 2026
++May 25, 2027
++November 23, 2027
+ Questions?
+ Email all rulemaking related inquiries to
+ pharmacy.rulemaking@bop.oregon.gov
+ .
+ 2026 Proposed &amp; Adopted Rules
++The Board permanently adopted the following rules at the December 2026 board meeting:
++Div 043 - Practitioner Dispensing - Dispensing Practitioner Drug Outlets (DPDO) - Registration &amp; Inspections
++*Effective 12/10/2026
++Div 110 - Licensing Fees: Workforce Data Collection Fee
++*Effective 12/10/2026
++Div 125 - Certified Oregon Pharmacy</description><pubDate>Fri, 11 Dec 2026 05:59:03 GMT</pubDate></item><item><title>[Potential source change] MN | SRC-WEB-MN</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MN/ff468c59027f11de16b90fc4.html</link><guid isPermaLink="false">uksp-SRC-WEB-MN-ff468c59027f11de16b90fc4</guid><description>Unverified content difference detected at https://mn.gov/boards/pharmacy/public/rulemaking.jsp on 2026-12-11T05:58:56+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -1,4 +1,6 @@
+ skip to content
++close
++Board of Pharmacy Online Services may experience interruptions between 10am - 12pm on Friday, December 11 due to server maintenance. If you are unable to access your account during that time, please try again later.
+ Primary navigation
+ Rulemaking
+ Effective October 19, 2026, Minnesota Rules, part 6800.3400, subpart 1a took effect and permits the following information to be included on prescription drug labels:</description><pubDate>Fri, 11 Dec 2026 05:58:56 GMT</pubDate></item><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/b511d1063597c83f7536ea21.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-b511d1063597c83f7536ea21</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-12-10T03:21:13+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -1,6 +1,6 @@
  State Register
