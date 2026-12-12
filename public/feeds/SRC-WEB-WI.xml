@@ -1,5 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | WI</title><link>https://dsps.wi.gov/rules-statutes/pending-rules/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/c646b1f0498ab32f16e6bd6e.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-c646b1f0498ab32f16e6bd6e</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-08T23:39:00+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | WI</title><link>https://dsps.wi.gov/rules-statutes/pending-rules/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/1095c5fe2f442efb987ad6e9.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-1095c5fe2f442efb987ad6e9</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-12T05:58:25+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -34,16 +34,18 @@
+ Controlled Substances Board
+ Current Published Document
+ Current Status
+-SS 023-26: CSB 2.015 -Scheduling 7 Synthetic Benzimidazole-Opioids
++CR 26-058: CSB 2.015 -Scheduling 7 Synthetic Benzimidazole-Opioids
++Drafting Final Rule and Legislative Report
++SS 037-26: CSB 2.016 -Scheduling 4-chloromethcathinone
+ EIA Comment Period
+-SS 037-26: CSB 2.016 -Scheduling 4-chloromethcathinone
+-Drafting Rule
+ SS 036-26: CSB 2.017 -Scheduling 4-fluoroamphetamine
+-Drafting Rule
++EIA Comment Period
+ SS 053-26: CSB 2.018 - Scheduling Bromazolam
+-Scope Published
++EIA Comment Period
+ SS 063-26: CSB 2.019 - Scheduling 3-methoxyphencyclidine
+-Scope Published
++EIA Comment Period
++Affirmative Action Order: CSB 2.022 - Scheduling 2-Fluorodeschloroketamine
++Affirmative Action Order Effective 11/30/26
+ Cosmetology Examining Board
+ Current Published Document
+ Current S</description><pubDate>Sat, 12 Dec 2026 05:58:25 GMT</pubDate></item><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/c646b1f0498ab32f16e6bd6e.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-c646b1f0498ab32f16e6bd6e</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-08T23:39:00+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -10,14 +10,13 @@
  Accounting Examining Board

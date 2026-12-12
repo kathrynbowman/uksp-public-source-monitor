@@ -1,5 +1,26 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | PA</title><link>https://pacodeandbulletin.gov/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/07976c9c17731956d768c407.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-07976c9c17731956d768c407</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-04T20:59:38+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | PA</title><link>https://pacodeandbulletin.gov/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/54e0b0c2cde1a6083e5f515a.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-54e0b0c2cde1a6083e5f515a</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-12T05:58:20+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -6,8 +6,8 @@
+ VIEW CURRENT ISSUE
+ of the
+ BULLETIN
+-Volume 56 Number 49
+-Saturday, December 5, 2026
++Volume 56 Number 50
++Saturday, December 12, 2026
+ BROWSE
+ CODE
+ Select a Title
+@@ -151,6 +151,8 @@
+ - Pages 7585-7706
+ Number 49 - December 5, 2026
+ - Pages 7707-7818
++Number 50 - December 12, 2026
++- Pages 7819-7994
+ Volume 55
+ Number 1 - January 4, 2025
+ - Pages 1-230</description><pubDate>Sat, 12 Dec 2026 05:58:20 GMT</pubDate></item><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/07976c9c17731956d768c407.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-07976c9c17731956d768c407</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-04T20:59:38+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -6,8 +6,8 @@
  VIEW CURRENT ISSUE

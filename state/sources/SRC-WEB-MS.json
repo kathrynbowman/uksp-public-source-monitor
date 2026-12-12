@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-MS",
   "state_code": "MS",
   "official_url": "https://www.mbp.ms.gov/news/proposed-regulations",
-  "last_checked_utc": "2026-12-11T05:58:57+00:00",
+  "last_checked_utc": "2026-12-12T05:58:13+00:00",
   "status": "UNCHANGED",
-  "last_success_utc": "2026-12-11T05:58:57+00:00",
+  "last_success_utc": "2026-12-12T05:58:13+00:00",
   "last_sha256": "31fa23c2fb3405f39087c51b72300ed5b093c528564004cc9f66f57e9fab09c0",
   "last_error": null,
   "consecutive_failures": 0

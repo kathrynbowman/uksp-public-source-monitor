@@ -1,5 +1,13 @@
 [
   {
+    "id": "f99c40550787ff427404102b",
+    "observed_at": "2026-12-12T05:58:00+00:00",
+    "previous_sha256": "10442bb033f4ca542d6eca80310529169c27156236361e3b33923e9421216fa7",
+    "current_sha256": "a2dd8384e71322aa2e8bf2250c941927c4d4e3a644eb10fd0bf37bd96524354c",
+    "diff": "--- previous\n+++ current\n@@ -28,6 +28,10 @@\n Issue\n Date\n Pages\n+Authenticated PDF\n+Issue 50\n+Friday, December 11, 2026\n+p. 3207-3310\n Authenticated PDF\n Issue 49\n Friday, December 4, 2026",
+    "summary": "Unverified content difference detected at https://apps.azsos.gov/public_services/register/2026/contents.htm on 2026-12-12T05:58:00+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -28,6 +28,10 @@\n Issue\n Date\n Pages\n+Authenticated PDF\n+Issue 50\n+Friday, December 11, 2026\n+p. 3207-3310\n Authenticated PDF\n Issue 49\n Friday, December 4, 2026"
+  },
+  {
     "id": "39579bd99891972b716d057a",
     "observed_at": "2026-12-04T20:59:20+00:00",
     "previous_sha256": "8b90144cc3023b5e73ffcec16960659a7c89530cf7bc52852dc626edecd8bf3b",

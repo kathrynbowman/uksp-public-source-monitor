@@ -6,8 +6,8 @@ Refined Text Search (by Agency, Issue, etc)
 VIEW CURRENT ISSUE
 of the
 BULLETIN
-Volume 56 Number 49
-Saturday, December 5, 2026
+Volume 56 Number 50
+Saturday, December 12, 2026
 BROWSE
 CODE
 Select a Title
@@ -151,6 +151,8 @@ Number 48 - November 28, 2026
 - Pages 7585-7706
 Number 49 - December 5, 2026
 - Pages 7707-7818
+Number 50 - December 12, 2026
+- Pages 7819-7994
 Volume 55
 Number 1 - January 4, 2025
 - Pages 1-230

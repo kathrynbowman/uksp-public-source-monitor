@@ -1,5 +1,71 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] OR | SRC-WEB-OR</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OR/f81c8f162d1c195b13a0b97b.html</link><guid isPermaLink="false">uksp-SRC-WEB-OR-f81c8f162d1c195b13a0b97b</guid><description>Unverified content difference detected at https://www.oregon.gov/pharmacy/Pages/Rulemaking-Information.aspx on 2026-12-11T05:59:03+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/1095c5fe2f442efb987ad6e9.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-1095c5fe2f442efb987ad6e9</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-12T05:58:25+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -34,16 +34,18 @@
+ Controlled Substances Board
+ Current Published Document
+ Current Status
+-SS 023-26: CSB 2.015 -Scheduling 7 Synthetic Benzimidazole-Opioids
++CR 26-058: CSB 2.015 -Scheduling 7 Synthetic Benzimidazole-Opioids
++Drafting Final Rule and Legislative Report
++SS 037-26: CSB 2.016 -Scheduling 4-chloromethcathinone
+ EIA Comment Period
+-SS 037-26: CSB 2.016 -Scheduling 4-chloromethcathinone
+-Drafting Rule
+ SS 036-26: CSB 2.017 -Scheduling 4-fluoroamphetamine
+-Drafting Rule
++EIA Comment Period
+ SS 053-26: CSB 2.018 - Scheduling Bromazolam
+-Scope Published
++EIA Comment Period
+ SS 063-26: CSB 2.019 - Scheduling 3-methoxyphencyclidine
+-Scope Published
++EIA Comment Period
++Affirmative Action Order: CSB 2.022 - Scheduling 2-Fluorodeschloroketamine
++Affirmative Action Order Effective 11/30/26
+ Cosmetology Examining Board
+ Current Published Document
+ Current S</description><pubDate>Sat, 12 Dec 2026 05:58:25 GMT</pubDate></item><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/54e0b0c2cde1a6083e5f515a.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-54e0b0c2cde1a6083e5f515a</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-12T05:58:20+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -6,8 +6,8 @@
+ VIEW CURRENT ISSUE
+ of the
+ BULLETIN
+-Volume 56 Number 49
+-Saturday, December 5, 2026
++Volume 56 Number 50
++Saturday, December 12, 2026
+ BROWSE
+ CODE
+ Select a Title
+@@ -151,6 +151,8 @@
+ - Pages 7585-7706
+ Number 49 - December 5, 2026
+ - Pages 7707-7818
++Number 50 - December 12, 2026
++- Pages 7819-7994
+ Volume 55
+ Number 1 - January 4, 2025
+ - Pages 1-230</description><pubDate>Sat, 12 Dec 2026 05:58:20 GMT</pubDate></item><item><title>[Potential source change] MD | SRC-WEB-MD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MD/78a5cfcc2cec466d164bf22e.html</link><guid isPermaLink="false">uksp-SRC-WEB-MD-78a5cfcc2cec466d164bf22e</guid><description>Unverified content difference detected at https://regs.maryland.gov/ on 2026-12-12T05:58:09+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -19,7 +19,7 @@
+ Agency Meeting and Hearing Notices
+ Other documents considered to be in the public interest
+ Order Print and PDF Copies
+-The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of December 04, 2026. The text appearing here is not the official text. While this text has been prepared from data created and maintained by the Division of State Documents, only the printed or electronic version of the text obtained directly from the Division of State Documents is official, valid, and enforceable under Maryland law.
++The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of December 10, 2026. The text appearing here is not the offi</description><pubDate>Sat, 12 Dec 2026 05:58:09 GMT</pubDate></item><item><title>[Potential source change] AZ | SRC-WEB-AZ</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-AZ/f99c40550787ff427404102b.html</link><guid isPermaLink="false">uksp-SRC-WEB-AZ-f99c40550787ff427404102b</guid><description>Unverified content difference detected at https://apps.azsos.gov/public_services/register/2026/contents.htm on 2026-12-12T05:58:00+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -28,6 +28,10 @@
+ Issue
+ Date
+ Pages
++Authenticated PDF
++Issue 50
++Friday, December 11, 2026
++p. 3207-3310
+ Authenticated PDF
+ Issue 49
+ Friday, December 4, 2026</description><pubDate>Sat, 12 Dec 2026 05:58:00 GMT</pubDate></item><item><title>[Potential source change] OR | SRC-WEB-OR</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OR/f81c8f162d1c195b13a0b97b.html</link><guid isPermaLink="false">uksp-SRC-WEB-OR-f81c8f162d1c195b13a0b97b</guid><description>Unverified content difference detected at https://www.oregon.gov/pharmacy/Pages/Rulemaking-Information.aspx on 2026-12-11T05:59:03+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -15,16 +15,22 @@
  Search Current Rules by Chapter Number or Name

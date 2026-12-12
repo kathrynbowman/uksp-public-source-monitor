@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-CO",
   "state_code": "CO",
   "official_url": "https://www.sos.state.co.us/CCR/Welcome.do",
-  "last_checked_utc": "2026-12-11T05:58:48+00:00",
+  "last_checked_utc": "2026-12-12T05:58:02+00:00",
   "status": "UNCHANGED",
-  "last_success_utc": "2026-12-11T05:58:48+00:00",
+  "last_success_utc": "2026-12-12T05:58:02+00:00",
   "last_sha256": "66a4ff74906ddd04481c197185bb4a5af8cbc391c5c4f95cddc23f11caf337bc",
   "last_error": null,
   "consecutive_failures": 0
