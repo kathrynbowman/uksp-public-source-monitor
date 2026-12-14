@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-WI",
   "state_code": "WI",
   "official_url": "https://dsps.wi.gov/rules-statutes/pending-rules/",
-  "last_checked_utc": "2026-12-13T04:41:30+00:00",
+  "last_checked_utc": "2026-12-14T03:52:14+00:00",
   "status": "UNCHANGED",
-  "last_success_utc": "2026-12-13T04:41:30+00:00",
+  "last_success_utc": "2026-12-14T03:52:14+00:00",
   "last_sha256": "0f4088b76d600695be14b40fe4d353c1f44a368e4b83f49da413eb72cef86171",
   "last_error": null,
   "consecutive_failures": 0

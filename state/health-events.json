@@ -1,5 +1,55 @@
 [
   {
+    "id": "264619ed56f7018b573a4812",
+    "kind": "failure",
+    "state_code": "TX",
+    "source_id": "SRC-WEB-TX",
+    "source_url": "https://www.pharmacy.texas.gov/Rules_Recent_Proposed_Changes.asp",
+    "observed_at": "2026-12-14T03:52:15+00:00",
+    "error": "HTTPSConnectionPool(host='www.pharmacy.texas.gov', port=443): Max retries exceeded with url: /Rules_Recent_Proposed_Changes.asp (Caused by NewConnectionError(\"HTTPSConnection(host='www.pharmacy.texas.gov', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "9514ab0e9f987396c9ff2f31",
+    "kind": "failure",
+    "state_code": "MA",
+    "source_id": "SRC-WEB-MA",
+    "source_url": "https://www.sec.state.ma.us/divisions/pubs-regs/pubs-regs.htm",
+    "observed_at": "2026-12-14T03:52:15+00:00",
+    "error": "Too little usable text to form a trustworthy baseline",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "7e3210dda5f284767540d1ba",
+    "kind": "failure",
+    "state_code": "CO",
+    "source_id": "SRC-WEB-CO",
+    "source_url": "https://www.sos.state.co.us/CCR/Welcome.do",
+    "observed_at": "2026-12-14T03:52:15+00:00",
+    "error": "403 Client Error: Forbidden for url: https://www.sos.state.co.us/CCR/Welcome.do",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "583591e0976f5df109903b37",
+    "kind": "failure",
+    "state_code": "AZ",
+    "source_id": "SRC-WEB-AZ",
+    "source_url": "https://apps.azsos.gov/public_services/register/2026/contents.htm",
+    "observed_at": "2026-12-14T03:52:15+00:00",
+    "error": "403 Client Error: Forbidden for url: https://apps.azsos.gov/public_services/register/2026/contents.htm",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "fb6d7058a0a07842a231abb9",
+    "kind": "failure",
+    "state_code": "AL",
+    "source_id": "SRC-WEB-AL",
+    "source_url": "https://albop.com/statutes-rules/",
+    "observed_at": "2026-12-14T03:52:15+00:00",
+    "error": "Too little usable text to form a trustworthy baseline",
+    "consecutive_failures": 1
+  },
+  {
     "id": "49d4803bc06be344445233db",
     "kind": "restored",
     "state_code": "SD",
