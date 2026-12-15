@@ -1,5 +1,65 @@
 [
   {
+    "id": "e0b0e20e0ac62aabd80f2135",
+    "kind": "restored",
+    "state_code": "TX",
+    "source_id": "SRC-WEB-TX",
+    "source_url": "https://www.pharmacy.texas.gov/Rules_Recent_Proposed_Changes.asp",
+    "observed_at": "2026-12-15T10:10:46+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "62cc538c764a961995296129",
+    "kind": "failure",
+    "state_code": "NH",
+    "source_id": "SRC-WEB-NH",
+    "source_url": "https://www.gc.nh.gov/rules/",
+    "observed_at": "2026-12-15T10:10:46+00:00",
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "d0855c4d1bc219c8be26c315",
+    "kind": "restored",
+    "state_code": "MA",
+    "source_id": "SRC-WEB-MA",
+    "source_url": "https://www.sec.state.ma.us/divisions/pubs-regs/pubs-regs.htm",
+    "observed_at": "2026-12-15T10:10:46+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "f26d5446c210cce67611dc90",
+    "kind": "restored",
+    "state_code": "CO",
+    "source_id": "SRC-WEB-CO",
+    "source_url": "https://www.sos.state.co.us/CCR/Welcome.do",
+    "observed_at": "2026-12-15T10:10:46+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "0523abe15fd02f82e25cd916",
+    "kind": "restored",
+    "state_code": "AZ",
+    "source_id": "SRC-WEB-AZ",
+    "source_url": "https://apps.azsos.gov/public_services/register/2026/contents.htm",
+    "observed_at": "2026-12-15T10:10:46+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "4831606c06108a9efac6f2be",
+    "kind": "restored",
+    "state_code": "AL",
+    "source_id": "SRC-WEB-AL",
+    "source_url": "https://albop.com/statutes-rules/",
+    "observed_at": "2026-12-15T10:10:46+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
     "id": "264619ed56f7018b573a4812",
     "kind": "failure",
     "state_code": "TX",
