@@ -69,7 +69,7 @@
     "failed": false
   },
   "SRC-WEB-MN": {
-    "failed": false
+    "failed": true
   },
   "SRC-WEB-MO": {
     "failed": true
@@ -90,7 +90,7 @@
     "failed": false
   },
   "SRC-WEB-NH": {
-    "failed": true
+    "failed": false
   },
   "SRC-WEB-NJ": {
     "failed": false

@@ -2,10 +2,10 @@
   "source_id": "SRC-WEB-NH",
   "state_code": "NH",
   "official_url": "https://www.gc.nh.gov/rules/",
-  "last_checked_utc": "2026-12-15T10:10:33+00:00",
-  "status": "FAILED",
-  "last_success_utc": "2026-12-14T03:52:08+00:00",
+  "last_checked_utc": "2026-12-16T06:00:29+00:00",
+  "status": "UNCHANGED",
+  "last_success_utc": "2026-12-16T06:00:29+00:00",
   "last_sha256": "73e96f0e16208fdae817bb9522c15c973f29b5680343c9a1562361f7aa225c0e",
-  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "consecutive_failures": 1
+  "last_error": null,
+  "consecutive_failures": 0
 }

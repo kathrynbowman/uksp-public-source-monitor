@@ -1,5 +1,13 @@
 [
   {
+    "id": "444db4ec459408e97efa8adc",
+    "observed_at": "2026-12-16T06:00:17+00:00",
+    "previous_sha256": "02916aec8f079d76b81c759c4d4eb39551e5345056f17e39187c9d1bbcc132ac",
+    "current_sha256": "8cbcb570e262864deb7ea90df5dfae7185379324c496778e7f3d008e4cb15105",
+    "diff": "--- previous\n+++ current\n@@ -159,6 +159,7 @@\n August 10, 2026\n September 14, 2026\n October 5, 2026\n+November 9, 2026\n Archived Board Minutes\n 2025\n January 13, 2025",
+    "summary": "Unverified content difference detected at https://www.in.gov/pla/professions/pharmacy-home/pharmacy-board/ on 2026-12-16T06:00:17+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -159,6 +159,7 @@\n August 10, 2026\n September 14, 2026\n October 5, 2026\n+November 9, 2026\n Archived Board Minutes\n 2025\n January 13, 2025"
+  },
+  {
     "id": "4cd167e18e5b59a520a47512",
     "observed_at": "2026-11-19T13:40:13+00:00",
     "previous_sha256": "0f6ffd9924f90c424f7dda203485120d5fd3f54441aff65a9dd91fa25527f184",

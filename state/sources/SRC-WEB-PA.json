@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-PA",
   "state_code": "PA",
   "official_url": "https://pacodeandbulletin.gov/",
-  "last_checked_utc": "2026-12-15T10:10:38+00:00",
+  "last_checked_utc": "2026-12-16T06:00:33+00:00",
   "status": "UNCHANGED",
-  "last_success_utc": "2026-12-15T10:10:38+00:00",
+  "last_success_utc": "2026-12-16T06:00:33+00:00",
   "last_sha256": "643b3cc8621e0bd092f7172193a62ac7e77d715884c964bd4cee7f43d3f75432",
   "last_error": null,
   "consecutive_failures": 0

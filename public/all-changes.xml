@@ -1,5 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WA | SRC-WEB-WA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WA/889ace4072c73c5ac204dc9a.html</link><guid isPermaLink="false">uksp-SRC-WEB-WA-889ace4072c73c5ac204dc9a</guid><description>Unverified content difference detected at https://leg.wa.gov/state-laws-and-rules/washington-state-register/ on 2026-12-15T10:10:43+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] UT | SRC-WEB-UT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-UT/d030703efa7b31430bc56bcb.html</link><guid isPermaLink="false">uksp-SRC-WEB-UT-d030703efa7b31430bc56bcb</guid><description>Unverified content difference detected at https://rules.utah.gov/publications/utah-state-bulletin/ on 2026-12-16T06:00:37+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -23,6 +23,8 @@
+ Utah State Bulletin
+ are archived and available for reference, research, or recordkeeping.
+ The 2026 issues of the Bulletin are available in PDF (official) format.
++Vol. 2026, No. 24 (12/15/2026) PDF
++MD5 Hash: 6dc3a21a21b89831e7185d37c274cf3f
+ Vol. 2026, No. 23 (12/01/2026) PDF
+ MD5 Hash: 324a4fd5bfde9940b95df35ffe4012ee
+ Vol. 2026, No. 22 (11/15/2026) PDF</description><pubDate>Wed, 16 Dec 2026 06:00:37 GMT</pubDate></item><item><title>[Potential source change] IN | SRC-WEB-IN</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-IN/444db4ec459408e97efa8adc.html</link><guid isPermaLink="false">uksp-SRC-WEB-IN-444db4ec459408e97efa8adc</guid><description>Unverified content difference detected at https://www.in.gov/pla/professions/pharmacy-home/pharmacy-board/ on 2026-12-16T06:00:17+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -159,6 +159,7 @@
+ August 10, 2026
+ September 14, 2026
+ October 5, 2026
++November 9, 2026
+ Archived Board Minutes
+ 2025
+ January 13, 2025</description><pubDate>Wed, 16 Dec 2026 06:00:17 GMT</pubDate></item><item><title>[Potential source change] WA | SRC-WEB-WA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WA/889ace4072c73c5ac204dc9a.html</link><guid isPermaLink="false">uksp-SRC-WEB-WA-889ace4072c73c5ac204dc9a</guid><description>Unverified content difference detected at https://leg.wa.gov/state-laws-and-rules/washington-state-register/ on 2026-12-15T10:10:43+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -5,7 +5,7 @@
  Washington State Register
