@@ -1,5 +1,29 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | CA</title><link>https://pharmacy.ca.gov/laws_regs/pending_regs.shtml</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] CA | SRC-WEB-CA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CA/64f155611eaa2ba6f5068b4e.html</link><guid isPermaLink="false">uksp-SRC-WEB-CA-64f155611eaa2ba6f5068b4e</guid><description>Unverified content difference detected at https://pharmacy.ca.gov/laws_regs/pending_regs.shtml on 2026-12-10T03:20:47+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | CA</title><link>https://pharmacy.ca.gov/laws_regs/pending_regs.shtml</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] CA | SRC-WEB-CA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CA/1f0aea424eec6c42be544468.html</link><guid isPermaLink="false">uksp-SRC-WEB-CA-1f0aea424eec6c42be544468</guid><description>Unverified content difference detected at https://pharmacy.ca.gov/laws_regs/pending_regs.shtml on 2026-12-16T21:14:05+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -50,22 +50,3 @@
+ (PDF)
+ Modified Text
+ (PDF)
+-Remote Processing
+-Documents
+-Add section 1717.11of Title 16, Division 17, Article 2 of the California Code of Regulations
+-Chronology and Status
+-Board Approved Proposed Text for Rulemaking: November 6, 2025
+-45–Day Comment Period: January 9, 2026 – February 24, 2026
+-15-Day Comment Period: March 19, 2026 – April 3, 2026
+-Adopted by the Board on April 29, 2026
+-Current Status: Final Rulemaking File Under Review by Office of Administrative Law
+-Notice of Proposed Action
+-(PDF)
+-Initial Statement of Reasons
+-(PDF)
+-Proposed Text
+-(PDF)
+-Notice of Modified Text
+-(PDF)
+-Modified Text
+-(PDF)</description><pubDate>Wed, 16 Dec 2026 21:14:05 GMT</pubDate></item><item><title>[Potential source change] CA | SRC-WEB-CA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CA/64f155611eaa2ba6f5068b4e.html</link><guid isPermaLink="false">uksp-SRC-WEB-CA-64f155611eaa2ba6f5068b4e</guid><description>Unverified content difference detected at https://pharmacy.ca.gov/laws_regs/pending_regs.shtml on 2026-12-10T03:20:47+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -1,7 +1,7 @@
  Home

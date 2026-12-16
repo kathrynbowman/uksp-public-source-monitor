@@ -1,5 +1,71 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] UT | SRC-WEB-UT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-UT/d030703efa7b31430bc56bcb.html</link><guid isPermaLink="false">uksp-SRC-WEB-UT-d030703efa7b31430bc56bcb</guid><description>Unverified content difference detected at https://rules.utah.gov/publications/utah-state-bulletin/ on 2026-12-16T06:00:37+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] OR | SRC-WEB-OR</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OR/49fb7153929660ac813940f9.html</link><guid isPermaLink="false">uksp-SRC-WEB-OR-49fb7153929660ac813940f9</guid><description>Unverified content difference detected at https://www.oregon.gov/pharmacy/Pages/Rulemaking-Information.aspx on 2026-12-16T21:14:24+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -31,6 +31,26 @@
+ *Effective 12/10/2026
+ Div 125 - Certified Oregon Pharmacy Technicians and Pharmacy Technicians - Services: Vaccine Administration
+ *Effective 12/10/2026
++Divs 110/115 - Multistate Pharmacy Jurisprudence Examination (MPJE) &amp; Uniform Multistate Pharmacy Jurisprudence Examination (UMPJE)
++*Effective 12/16/2026
++Div 115 - Services: Prescribing - Pursuant to Protocol
++*Effective 12/16/2026
++Standard Vaccination Protocol for Adults 18 Years of Age and Older &amp; Assessment and Treatment Care Pathway
++v. 09/2026
++Standard Vaccination Protocol for Persons 7 through 17 Years of Age &amp; Assessment and Treatment Care Pathway
++v. 09/2026
++Standard Vaccination Protocol for Managing Adverse Reactions &amp; Assessment and Treatment Care Pathway
++v. 09/2026
++Coronavirus 19
++v. 09/2026
++Influenza
++v. 09/2026
++Respiratory Syncytial Virus
++v. 09/2026
++Div 143 - Pharmacy</description><pubDate>Wed, 16 Dec 2026 21:14:24 GMT</pubDate></item><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/454f4c3f337419de6107c680.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-454f4c3f337419de6107c680</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-12-16T21:14:23+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -1,6 +1,6 @@
+ State Register
+ State Register
+-The December 9, 2026/Vol. XLVIII, Issue 49 of the State Register is now available.
++The December 16, 2026/Vol. XLVIII, Issue 50 of the State Register is now available.
+ see the latest
+ Overview
+ The Division of Administrative Rules provides vital web and publication services to all of the divisions within the Department of State as well as supporting New York's rule making process. DAR produces the weekly State Register that provides information on the rule making activities of state agencies. The division also is the official compiler of state agency rules and regulations (NYCRR) and it publishes information on the Great Seal of New York, the State Constitution, and other official state documents.
+@@ -41,8 +41,10 @@
+ 2017
+ 2016
+ 2015
+-666
++667
+ results found
++2026
++December 16, 2026/Vol. XLVIII, Issue 50
+ 2026
+ De</description><pubDate>Wed, 16 Dec 2026 21:14:23 GMT</pubDate></item><item><title>[Potential source change] CA | SRC-WEB-CA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CA/1f0aea424eec6c42be544468.html</link><guid isPermaLink="false">uksp-SRC-WEB-CA-1f0aea424eec6c42be544468</guid><description>Unverified content difference detected at https://pharmacy.ca.gov/laws_regs/pending_regs.shtml on 2026-12-16T21:14:05+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -50,22 +50,3 @@
+ (PDF)
+ Modified Text
+ (PDF)
+-Remote Processing
+-Documents
+-Add section 1717.11of Title 16, Division 17, Article 2 of the California Code of Regulations
+-Chronology and Status
+-Board Approved Proposed Text for Rulemaking: November 6, 2025
+-45–Day Comment Period: January 9, 2026 – February 24, 2026
+-15-Day Comment Period: March 19, 2026 – April 3, 2026
+-Adopted by the Board on April 29, 2026
+-Current Status: Final Rulemaking File Under Review by Office of Administrative Law
+-Notice of Proposed Action
+-(PDF)
+-Initial Statement of Reasons
+-(PDF)
+-Proposed Text
+-(PDF)
+-Notice of Modified Text
+-(PDF)
+-Modified Text
+-(PDF)</description><pubDate>Wed, 16 Dec 2026 21:14:05 GMT</pubDate></item><item><title>[Potential source change] UT | SRC-WEB-UT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-UT/d030703efa7b31430bc56bcb.html</link><guid isPermaLink="false">uksp-SRC-WEB-UT-d030703efa7b31430bc56bcb</guid><description>Unverified content difference detected at https://rules.utah.gov/publications/utah-state-bulletin/ on 2026-12-16T06:00:37+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -23,6 +23,8 @@
  Utah State Bulletin

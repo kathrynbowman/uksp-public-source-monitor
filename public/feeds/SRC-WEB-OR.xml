@@ -1,5 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | OR</title><link>https://www.oregon.gov/pharmacy/Pages/Rulemaking-Information.aspx</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] OR | SRC-WEB-OR</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OR/f81c8f162d1c195b13a0b97b.html</link><guid isPermaLink="false">uksp-SRC-WEB-OR-f81c8f162d1c195b13a0b97b</guid><description>Unverified content difference detected at https://www.oregon.gov/pharmacy/Pages/Rulemaking-Information.aspx on 2026-12-11T05:59:03+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | OR</title><link>https://www.oregon.gov/pharmacy/Pages/Rulemaking-Information.aspx</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] OR | SRC-WEB-OR</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OR/49fb7153929660ac813940f9.html</link><guid isPermaLink="false">uksp-SRC-WEB-OR-49fb7153929660ac813940f9</guid><description>Unverified content difference detected at https://www.oregon.gov/pharmacy/Pages/Rulemaking-Information.aspx on 2026-12-16T21:14:24+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -31,6 +31,26 @@
+ *Effective 12/10/2026
+ Div 125 - Certified Oregon Pharmacy Technicians and Pharmacy Technicians - Services: Vaccine Administration
+ *Effective 12/10/2026
++Divs 110/115 - Multistate Pharmacy Jurisprudence Examination (MPJE) &amp; Uniform Multistate Pharmacy Jurisprudence Examination (UMPJE)
++*Effective 12/16/2026
++Div 115 - Services: Prescribing - Pursuant to Protocol
++*Effective 12/16/2026
++Standard Vaccination Protocol for Adults 18 Years of Age and Older &amp; Assessment and Treatment Care Pathway
++v. 09/2026
++Standard Vaccination Protocol for Persons 7 through 17 Years of Age &amp; Assessment and Treatment Care Pathway
++v. 09/2026
++Standard Vaccination Protocol for Managing Adverse Reactions &amp; Assessment and Treatment Care Pathway
++v. 09/2026
++Coronavirus 19
++v. 09/2026
++Influenza
++v. 09/2026
++Respiratory Syncytial Virus
++v. 09/2026
++Div 143 - Pharmacy</description><pubDate>Wed, 16 Dec 2026 21:14:24 GMT</pubDate></item><item><title>[Potential source change] OR | SRC-WEB-OR</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-OR/f81c8f162d1c195b13a0b97b.html</link><guid isPermaLink="false">uksp-SRC-WEB-OR-f81c8f162d1c195b13a0b97b</guid><description>Unverified content difference detected at https://www.oregon.gov/pharmacy/Pages/Rulemaking-Information.aspx on 2026-12-11T05:59:03+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -15,16 +15,22 @@
  Search Current Rules by Chapter Number or Name

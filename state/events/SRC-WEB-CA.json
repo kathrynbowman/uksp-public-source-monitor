@@ -1,5 +1,13 @@
 [
   {
+    "id": "1f0aea424eec6c42be544468",
+    "observed_at": "2026-12-16T21:14:05+00:00",
+    "previous_sha256": "dcb5cc64ee532b529c831a9ff4ba2639de913a13a2dc037cd1e75b75ccb68519",
+    "current_sha256": "da1487c3458c21936a9abbb836412a7def1c90937b64866b25b296fc2fadb1a5",
+    "diff": "--- previous\n+++ current\n@@ -50,22 +50,3 @@\n (PDF)\n Modified Text\n (PDF)\n-Remote Processing\n-Documents\n-Add section 1717.11of Title 16, Division 17, Article 2 of the California Code of Regulations\n-Chronology and Status\n-Board Approved Proposed Text for Rulemaking: November 6, 2025\n-45–Day Comment Period: January 9, 2026 – February 24, 2026\n-15-Day Comment Period: March 19, 2026 – April 3, 2026\n-Adopted by the Board on April 29, 2026\n-Current Status: Final Rulemaking File Under Review by Office of Administrative Law\n-Notice of Proposed Action\n-(PDF)\n-Initial Statement of Reasons\n-(PDF)\n-Proposed Text\n-(PDF)\n-Notice of Modified Text\n-(PDF)\n-Modified Text\n-(PDF)",
+    "summary": "Unverified content difference detected at https://pharmacy.ca.gov/laws_regs/pending_regs.shtml on 2026-12-16T21:14:05+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -50,22 +50,3 @@\n (PDF)\n Modified Text\n (PDF)\n-Remote Processing\n-Documents\n-Add section 1717.11of Title 16, Division 17, Article 2 of the California Code of Regulations\n-Chronology and Status\n-Board Approved Proposed Text for Rulemaking: November 6, 2025\n-45–Day Comment Period: January 9, 2026 – February 24, 2026\n-15-Day Comment Period: March 19, 2026 – April 3, 2026\n-Adopted by the Board on April 29, 2026\n-Current Status: Final Rulemaking File Under Review by Office of Administrative Law\n-Notice of Proposed Action\n-(PDF)\n-Initial Statement of Reasons\n-(PDF)\n-Proposed Text\n-(PDF)\n-Notice of Modified Text\n-(PDF)\n-Modified Text\n-(PDF)"
+  },
+  {
     "id": "64f155611eaa2ba6f5068b4e",
     "observed_at": "2026-12-10T03:20:47+00:00",
     "previous_sha256": "360d92eca4e7e256e53d41d4e790ffe71a3b34581a5f9d255522cbd5db6555b2",
