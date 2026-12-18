@@ -1,5 +1,13 @@
 [
   {
+    "id": "869a286160e92e619351ae1d",
+    "observed_at": "2026-12-18T17:45:51+00:00",
+    "previous_sha256": "0f4088b76d600695be14b40fe4d353c1f44a368e4b83f49da413eb72cef86171",
+    "current_sha256": "ec57886f56bdc87c5d7c5ed33551d0ba4482dbd3df82d2a2c9f60ac677aff5e5",
+    "diff": "--- previous\n+++ current\n@@ -86,9 +86,9 @@\n Current Published Document\n Current Status\n CR 26-046: HAS 1 and 6 to 8 - Renewal and Reinstatement\n-Final Rule Draft Approved by the Governor\n+Rule Effective February 1, 2027\n CR 26-047: HAS 6 - Audiologist Practical Examination\n-Final Rule Draft Approved by the Governor\n+Rule Effective February 1, 2027\n SS 089-26: HAS 8 - Continuing Education\n Scope Statement Published\n Marriage and Family Therapy, Professional Counseling, and Social Work Examining Board\n@@ -194,6 +194,6 @@\n SS 011-25: SPS 320 to 325 - Update to the Uniform Dwelling Code\n Drafting Rule\n SS 073-26: SPS 320 - Family Child Care Centers\n-Emergency Rule Draft Approved by the Governor\n+Emergency Rule Effective December 22, 2026\n Return to Rules and Statutes Page\n Back to top button",
+    "summary": "Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-18T17:45:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -86,9 +86,9 @@\n Current Published Document\n Current Status\n CR 26-046: HAS 1 and 6 to 8 - Renewal and Reinstatement\n-Final Rule Draft Approved by the Governor\n+Rule Effective February 1, 2027\n CR 26-047: HAS 6 - Audiologist Practical Examination\n-Final Rule Draft Approved by the Governor\n+Rule Effective February 1, 2027\n SS 089-26: HAS 8 - Continuing Education\n Scope Statement Published\n Marriage and Family Therapy, Professional Counseling, and Social Work Examining Board\n@@ -194,6 +194,6 @@\n SS 011-25: SPS 320 to 325 - Update to the Uniform Dwelling Code\n Drafting Rule\n SS 073-26: SPS 320 - Family Child Care Centers\n-Emergency Rule Draft Approved by the Governor\n+Emergency Rule Effective December 22, 2026\n Return to Rules and Statutes Page\n Back to top button"
+  },
+  {
     "id": "1095c5fe2f442efb987ad6e9",
     "observed_at": "2026-12-12T05:58:25+00:00",
     "previous_sha256": "5dd6b3de9e67b4f4dd92d121cdb5e6de984c63cbe00b937dc7c0d77247e60c61",

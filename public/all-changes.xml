@@ -1,5 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] MD | SRC-WEB-MD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MD/263044668eb88e2c0b928aea.html</link><guid isPermaLink="false">uksp-SRC-WEB-MD-263044668eb88e2c0b928aea</guid><description>Unverified content difference detected at https://regs.maryland.gov/ on 2026-12-17T17:57:55+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/869a286160e92e619351ae1d.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-869a286160e92e619351ae1d</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-18T17:45:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -86,9 +86,9 @@
+ Current Published Document
+ Current Status
+ CR 26-046: HAS 1 and 6 to 8 - Renewal and Reinstatement
+-Final Rule Draft Approved by the Governor
++Rule Effective February 1, 2027
+ CR 26-047: HAS 6 - Audiologist Practical Examination
+-Final Rule Draft Approved by the Governor
++Rule Effective February 1, 2027
+ SS 089-26: HAS 8 - Continuing Education
+ Scope Statement Published
+ Marriage and Family Therapy, Professional Counseling, and Social Work Examining Board
+@@ -194,6 +194,6 @@
+ SS 011-25: SPS 320 to 325 - Update to the Uniform Dwelling Code
+ Drafting Rule
+ SS 073-26: SPS 320 - Family Child Care Centers
+-Emergency Rule Draft Approved by the Governor
++Emergency Rule Effective December 22, 2026
+ Return to Rules and Statutes Page
+ Back to top button</description><pubDate>Fri, 18 Dec 2026 17:45:51 GMT</pubDate></item><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/dad9031ed755bd6ccc672ca0.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-dad9031ed755bd6ccc672ca0</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-18T17:45:46+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -6,8 +6,8 @@
+ VIEW CURRENT ISSUE
+ of the
+ BULLETIN
+-Volume 56 Number 50
+-Saturday, December 12, 2026
++Volume 56 Number 51
++Saturday, December 19, 2026
+ BROWSE
+ CODE
+ Select a Title
+@@ -153,6 +153,8 @@
+ - Pages 7707-7818
+ Number 50 - December 12, 2026
+ - Pages 7819-7994
++Number 51 - December 19, 2026
++- Pages 7995-8190
+ Volume 55
+ Number 1 - January 4, 2025
+ - Pages 1-230</description><pubDate>Fri, 18 Dec 2026 17:45:46 GMT</pubDate></item><item><title>[Potential source change] NH | SRC-WEB-NH</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NH/16aa4b97418fda3c5994893c.html</link><guid isPermaLink="false">uksp-SRC-WEB-NH-16aa4b97418fda3c5994893c</guid><description>Unverified content difference detected at https://www.gc.nh.gov/rules/ on 2026-12-18T17:45:43+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -5,10 +5,9 @@
+ Agency Portal
+ Contact
+ Office of Legislative Services
+-Administrative Rules
+-25 Capitol Street
+-State House Annex, Room 234
+-Concord, NH 03301-6312
++Division of Administrative Rules
++1 Granite Place, Room 146
++Concord, NH 03301
+ adminrules@gc.nh.gov
+ Tel. (603)271-3680
+ TDD Relay NH (800)735-2964</description><pubDate>Fri, 18 Dec 2026 17:45:43 GMT</pubDate></item><item><title>[Potential source change] MD | SRC-WEB-MD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MD/263044668eb88e2c0b928aea.html</link><guid isPermaLink="false">uksp-SRC-WEB-MD-263044668eb88e2c0b928aea</guid><description>Unverified content difference detected at https://regs.maryland.gov/ on 2026-12-17T17:57:55+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -19,7 +19,7 @@
  Agency Meeting and Hearing Notices

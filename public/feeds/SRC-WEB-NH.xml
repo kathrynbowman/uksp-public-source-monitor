@@ -1,2 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | NH</title><link>https://www.gc.nh.gov/rules/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language></channel></rss>
+<rss version="2.0"><channel><title>UKSP unverified source changes | NH</title><link>https://www.gc.nh.gov/rules/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] NH | SRC-WEB-NH</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NH/16aa4b97418fda3c5994893c.html</link><guid isPermaLink="false">uksp-SRC-WEB-NH-16aa4b97418fda3c5994893c</guid><description>Unverified content difference detected at https://www.gc.nh.gov/rules/ on 2026-12-18T17:45:43+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -5,10 +5,9 @@
+ Agency Portal
+ Contact
+ Office of Legislative Services
+-Administrative Rules
+-25 Capitol Street
+-State House Annex, Room 234
+-Concord, NH 03301-6312
++Division of Administrative Rules
++1 Granite Place, Room 146
++Concord, NH 03301
+ adminrules@gc.nh.gov
+ Tel. (603)271-3680
+ TDD Relay NH (800)735-2964</description><pubDate>Fri, 18 Dec 2026 17:45:43 GMT</pubDate></item></channel></rss>
