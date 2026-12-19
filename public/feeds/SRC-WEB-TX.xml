@@ -1,2 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | TX</title><link>https://www.pharmacy.texas.gov/Rules_Recent_Proposed_Changes.asp</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language></channel></rss>
+<rss version="2.0"><channel><title>UKSP unverified source changes | TX</title><link>https://www.pharmacy.texas.gov/Rules_Recent_Proposed_Changes.asp</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] TX | SRC-WEB-TX</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-TX/2c8e845b0a935f763accaa83.html</link><guid isPermaLink="false">uksp-SRC-WEB-TX-2c8e845b0a935f763accaa83</guid><description>Unverified content difference detected at https://www.pharmacy.texas.gov/Rules_Recent_Proposed_Changes.asp on 2026-12-19T17:12:13+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -1,4 +1,32 @@
+ Recent Proposed Rule Changes
++In the
++December 18, 2026
++, edition of the
++Texas Register
++, the Board proposed amendments to:
++§291.9 concerning Prescription Pick Up Locations
++§291.13 concerning Telehealth Services Provided by a Pharmacist
++§291.29 concerning Professional Responsibility of Pharmacists
++§291.34 concerning Records
++§291.55 concerning Records
++§291.75 concerning Records
++§291.76 concerning Class C Pharmacies Located in a Freestanding Ambulatory Surgical Center
++§291.94 concerning Records
++§291.105 concerning Records
++§291.127 concerning Emergency Remote Pharmacy License
++§291.131 concerning Pharmacies Compounding Non-Sterile Preparations
++§291.133 concerning Pharmacies Compounding Sterile Preparations
++§291.151 concerning Pharmacies Located in a Freestanding Emergency Medical Care Facility (Class F)
++§291.153 concerning Central P</description><pubDate>Sat, 19 Dec 2026 17:12:13 GMT</pubDate></item></channel></rss>

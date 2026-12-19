@@ -1,5 +1,46 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/869a286160e92e619351ae1d.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-869a286160e92e619351ae1d</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-18T17:45:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] TX | SRC-WEB-TX</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-TX/2c8e845b0a935f763accaa83.html</link><guid isPermaLink="false">uksp-SRC-WEB-TX-2c8e845b0a935f763accaa83</guid><description>Unverified content difference detected at https://www.pharmacy.texas.gov/Rules_Recent_Proposed_Changes.asp on 2026-12-19T17:12:13+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -1,4 +1,32 @@
+ Recent Proposed Rule Changes
++In the
++December 18, 2026
++, edition of the
++Texas Register
++, the Board proposed amendments to:
++§291.9 concerning Prescription Pick Up Locations
++§291.13 concerning Telehealth Services Provided by a Pharmacist
++§291.29 concerning Professional Responsibility of Pharmacists
++§291.34 concerning Records
++§291.55 concerning Records
++§291.75 concerning Records
++§291.76 concerning Class C Pharmacies Located in a Freestanding Ambulatory Surgical Center
++§291.94 concerning Records
++§291.105 concerning Records
++§291.127 concerning Emergency Remote Pharmacy License
++§291.131 concerning Pharmacies Compounding Non-Sterile Preparations
++§291.133 concerning Pharmacies Compounding Sterile Preparations
++§291.151 concerning Pharmacies Located in a Freestanding Emergency Medical Care Facility (Class F)
++§291.153 concerning Central P</description><pubDate>Sat, 19 Dec 2026 17:12:13 GMT</pubDate></item><item><title>[Potential source change] MD | SRC-WEB-MD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MD/6588081692a08784ff6490f7.html</link><guid isPermaLink="false">uksp-SRC-WEB-MD-6588081692a08784ff6490f7</guid><description>Unverified content difference detected at https://regs.maryland.gov/ on 2026-12-19T17:12:00+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -19,7 +19,7 @@
+ Agency Meeting and Hearing Notices
+ Other documents considered to be in the public interest
+ Order Print and PDF Copies
+-The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of December 16, 2026. The text appearing here is not the official text. While this text has been prepared from data created and maintained by the Division of State Documents, only the printed or electronic version of the text obtained directly from the Division of State Documents is official, valid, and enforceable under Maryland law.
++The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of December 18, 2026. The text appearing here is not the offi</description><pubDate>Sat, 19 Dec 2026 17:12:00 GMT</pubDate></item><item><title>[Potential source change] AZ | SRC-WEB-AZ</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-AZ/957c6fb0783031c5205e8c59.html</link><guid isPermaLink="false">uksp-SRC-WEB-AZ-957c6fb0783031c5205e8c59</guid><description>Unverified content difference detected at https://apps.azsos.gov/public_services/register/2026/contents.htm on 2026-12-19T17:11:52+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -28,6 +28,10 @@
+ Issue
+ Date
+ Pages
++Authenticated PDF
++Issue 51
++Friday, December 18, 2026
++p. 3311-3384
+ Authenticated PDF
+ Issue 50
+ Friday, December 11, 2026</description><pubDate>Sat, 19 Dec 2026 17:11:52 GMT</pubDate></item><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/869a286160e92e619351ae1d.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-869a286160e92e619351ae1d</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-18T17:45:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -86,9 +86,9 @@
  Current Published Document
