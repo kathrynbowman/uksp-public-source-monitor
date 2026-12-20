@@ -2,10 +2,10 @@
   "source_id": "SRC-WEB-CO",
   "state_code": "CO",
   "official_url": "https://www.sos.state.co.us/CCR/Welcome.do",
-  "last_checked_utc": "2026-12-19T17:11:53+00:00",
-  "status": "UNCHANGED",
+  "last_checked_utc": "2026-12-20T17:25:02+00:00",
+  "status": "FAILED",
   "last_success_utc": "2026-12-19T17:11:53+00:00",
   "last_sha256": "66a4ff74906ddd04481c197185bb4a5af8cbc391c5c4f95cddc23f11caf337bc",
-  "last_error": null,
-  "consecutive_failures": 0
+  "last_error": "403 Client Error: Forbidden for url: https://www.sos.state.co.us/CCR/Welcome.do",
+  "consecutive_failures": 1
 }

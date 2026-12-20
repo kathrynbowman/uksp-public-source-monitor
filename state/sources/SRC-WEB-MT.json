@@ -2,10 +2,10 @@
   "source_id": "SRC-WEB-MT",
   "state_code": "MT",
   "official_url": "https://boards.bsd.dli.mt.gov/pharmacy/regulations/rule-notices",
-  "last_checked_utc": "2026-12-19T17:12:03+00:00",
-  "status": "UNCHANGED",
-  "last_error": null,
-  "consecutive_failures": 0,
+  "last_checked_utc": "2026-12-20T17:25:11+00:00",
+  "status": "FAILED",
+  "last_error": "HTTPSConnectionPool(host='boards.bsd.dli.mt.gov', port=443): Max retries exceeded with url: /pharmacy/regulations/rule-notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='boards.bsd.dli.mt.gov', port=443) at 0x7f05e4fa8770>, 'Connection to boards.bsd.dli.mt.gov timed out. (connect timeout=8)'))",
+  "consecutive_failures": 1,
   "last_success_utc": "2026-12-19T17:12:03+00:00",
   "last_sha256": "f908601fe656fb96e167ef3cf39efd7c6d53b90535a7e1e61af3b15a76a4d177"
 }

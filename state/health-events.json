@@ -1,5 +1,65 @@
 [
   {
+    "id": "7a198e4e2eec4080432f7d78",
+    "kind": "failure",
+    "state_code": "TX",
+    "source_id": "SRC-WEB-TX",
+    "source_url": "https://www.pharmacy.texas.gov/Rules_Recent_Proposed_Changes.asp",
+    "observed_at": "2026-12-20T17:25:29+00:00",
+    "error": "HTTPSConnectionPool(host='www.pharmacy.texas.gov', port=443): Max retries exceeded with url: /Rules_Recent_Proposed_Changes.asp (Caused by NewConnectionError(\"HTTPSConnection(host='www.pharmacy.texas.gov', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "d315eceffe6fdc34fa271b9c",
+    "kind": "failure",
+    "state_code": "MT",
+    "source_id": "SRC-WEB-MT",
+    "source_url": "https://boards.bsd.dli.mt.gov/pharmacy/regulations/rule-notices",
+    "observed_at": "2026-12-20T17:25:29+00:00",
+    "error": "HTTPSConnectionPool(host='boards.bsd.dli.mt.gov', port=443): Max retries exceeded with url: /pharmacy/regulations/rule-notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='boards.bsd.dli.mt.gov', port=443) at 0x7f05e4fa8770>, 'Connection to boards.bsd.dli.mt.gov timed out. (connect timeout=8)'))",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "123ddfab1a0614557f351d14",
+    "kind": "failure",
+    "state_code": "MA",
+    "source_id": "SRC-WEB-MA",
+    "source_url": "https://www.sec.state.ma.us/divisions/pubs-regs/pubs-regs.htm",
+    "observed_at": "2026-12-20T17:25:29+00:00",
+    "error": "Too little usable text to form a trustworthy baseline",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "1f49381cd277f243c5bc2505",
+    "kind": "failure",
+    "state_code": "CO",
+    "source_id": "SRC-WEB-CO",
+    "source_url": "https://www.sos.state.co.us/CCR/Welcome.do",
+    "observed_at": "2026-12-20T17:25:29+00:00",
+    "error": "403 Client Error: Forbidden for url: https://www.sos.state.co.us/CCR/Welcome.do",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "ae7420dc4e3f80b243d42400",
+    "kind": "failure",
+    "state_code": "AZ",
+    "source_id": "SRC-WEB-AZ",
+    "source_url": "https://apps.azsos.gov/public_services/register/2026/contents.htm",
+    "observed_at": "2026-12-20T17:25:29+00:00",
+    "error": "403 Client Error: Forbidden for url: https://apps.azsos.gov/public_services/register/2026/contents.htm",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "fda1b8f13e9e6988c27e49b3",
+    "kind": "failure",
+    "state_code": "AL",
+    "source_id": "SRC-WEB-AL",
+    "source_url": "https://albop.com/statutes-rules/",
+    "observed_at": "2026-12-20T17:25:29+00:00",
+    "error": "Too little usable text to form a trustworthy baseline",
+    "consecutive_failures": 1
+  },
+  {
     "id": "a63454b37a2b4e76951dfa8d",
     "kind": "restored",
     "state_code": "NH",
