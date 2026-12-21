@@ -1,5 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | VT</title><link>https://sos.vermont.gov/pharmacy/statutes-rules-resources</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/064e946f8f4119618a98c371.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-064e946f8f4119618a98c371</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-11-25T13:45:15+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | VT</title><link>https://sos.vermont.gov/pharmacy/statutes-rules-resources</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/5c14e5db66b236beb8dbadf8.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-5c14e5db66b236beb8dbadf8</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-21T21:10:18+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -11,6 +11,7 @@
+ Prescription Monitoring
+ OPR Home
+ Visit the Calendar Page
++All Vermont Secretary of State offices are closing at 12 pm, Thursday 12/24 for the holiday. Offices will reopen for regular business hours, Monday 12/28.
+ A phishing scam is targeting licensees and business by email and phone, posing as the Office of Professional Regulation. These are not legitimate. You can always verify communications are legitimate by
+ contacting our office
+ .</description><pubDate>Mon, 21 Dec 2026 21:10:18 GMT</pubDate></item><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/064e946f8f4119618a98c371.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-064e946f8f4119618a98c371</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-11-25T13:45:15+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -11,6 +11,8 @@
  Prescription Monitoring

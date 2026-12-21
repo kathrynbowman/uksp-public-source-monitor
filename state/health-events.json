@@ -1,5 +1,75 @@
 [
   {
+    "id": "2eead85e88d0049508e32ad5",
+    "kind": "failure",
+    "state_code": "WI",
+    "source_id": "SRC-WEB-WI",
+    "source_url": "https://dsps.wi.gov/rules-statutes/pending-rules/",
+    "observed_at": "2026-12-21T21:10:38+00:00",
+    "error": "HTTPSConnectionPool(host='dsps.wi.gov', port=443): Max retries exceeded with url: /rules-statutes/pending-rules/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dsps.wi.gov', port=443) at 0x7f554e697830>, 'Connection to dsps.wi.gov timed out. (connect timeout=8)'))",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "dec3712bceb4126707158c50",
+    "kind": "restored",
+    "state_code": "TX",
+    "source_id": "SRC-WEB-TX",
+    "source_url": "https://www.pharmacy.texas.gov/Rules_Recent_Proposed_Changes.asp",
+    "observed_at": "2026-12-21T21:10:38+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "93e1d7ec560afa5f466d4936",
+    "kind": "restored",
+    "state_code": "MT",
+    "source_id": "SRC-WEB-MT",
+    "source_url": "https://boards.bsd.dli.mt.gov/pharmacy/regulations/rule-notices",
+    "observed_at": "2026-12-21T21:10:38+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "f1d8d2c8023ded496cb161ce",
+    "kind": "restored",
+    "state_code": "MA",
+    "source_id": "SRC-WEB-MA",
+    "source_url": "https://www.sec.state.ma.us/divisions/pubs-regs/pubs-regs.htm",
+    "observed_at": "2026-12-21T21:10:38+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "c1297abec189d6576f215983",
+    "kind": "restored",
+    "state_code": "CO",
+    "source_id": "SRC-WEB-CO",
+    "source_url": "https://www.sos.state.co.us/CCR/Welcome.do",
+    "observed_at": "2026-12-21T21:10:38+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "e5d5204dfc8befa4ff08d0e0",
+    "kind": "restored",
+    "state_code": "AZ",
+    "source_id": "SRC-WEB-AZ",
+    "source_url": "https://apps.azsos.gov/public_services/register/2026/contents.htm",
+    "observed_at": "2026-12-21T21:10:38+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "80a44b78e0c47a72bbdc15f6",
+    "kind": "restored",
+    "state_code": "AL",
+    "source_id": "SRC-WEB-AL",
+    "source_url": "https://albop.com/statutes-rules/",
+    "observed_at": "2026-12-21T21:10:38+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
     "id": "7a198e4e2eec4080432f7d78",
     "kind": "failure",
     "state_code": "TX",

@@ -2,10 +2,10 @@
   "source_id": "SRC-WEB-IN",
   "state_code": "IN",
   "official_url": "https://www.in.gov/pla/professions/pharmacy-home/pharmacy-board/",
-  "last_checked_utc": "2026-12-20T17:25:06+00:00",
+  "last_checked_utc": "2026-12-21T21:10:02+00:00",
   "status": "UNCHANGED",
   "last_error": null,
   "consecutive_failures": 0,
-  "last_success_utc": "2026-12-20T17:25:06+00:00",
+  "last_success_utc": "2026-12-21T21:10:02+00:00",
   "last_sha256": "8cbcb570e262864deb7ea90df5dfae7185379324c496778e7f3d008e4cb15105"
 }
