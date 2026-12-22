@@ -1,5 +1,35 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/5c14e5db66b236beb8dbadf8.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-5c14e5db66b236beb8dbadf8</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-21T21:10:18+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/d62bac5dcb063f51ca74fe68.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-d62bac5dcb063f51ca74fe68</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-22T19:28:18+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -160,7 +160,7 @@
+ Current Published Document
+ Current Status
+ SS 024-25: Pod 1 and 9 - Supervision of Physician Assistants
+-Drafting Rule
++EIA Comment Period
+ CR 26-029: Pod 1 and 10 - Podiatrists and Telehealth
+ Public Hearing Held
+ Psychology Examining Board</description><pubDate>Tue, 22 Dec 2026 19:28:18 GMT</pubDate></item><item><title>[Potential source change] NM | SRC-WEB-NM</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NM/0b4f36e13e995445ed593219.html</link><guid isPermaLink="false">uksp-SRC-WEB-NM-0b4f36e13e995445ed593219</guid><description>Unverified content difference detected at https://www.srca.nm.gov/nmac-home/new-mexico-register/ on 2026-12-22T19:28:12+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -16,11 +16,11 @@
+ Online Issues
+ Volume XXXVII
+ 
++Volume XXXVII, Issue 24, December 22, 2026
++
+ Volume XXXVII, Issue 23, December 8, 2026
+ 
+ Volume XXXVII, Issue 22, November 17, 2026
+-
+-Volume XXXVII, Issue 21, November 3, 2026
+ Other Issues
+ 
+ Cumulative Index 2026 (Issues 1 - 21)</description><pubDate>Tue, 22 Dec 2026 19:28:12 GMT</pubDate></item><item><title>[Potential source change] NE | SRC-WEB-NE</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NE/4e4437b66ce08c477df40b31.html</link><guid isPermaLink="false">uksp-SRC-WEB-NE-4e4437b66ce08c477df40b31</guid><description>Unverified content difference detected at https://dhhs.ne.gov/Pages/Upcoming-Public-Hearings.aspx on 2026-12-22T19:28:10+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -79,5 +79,26 @@
+ Interested persons may attend the hearing and provide verbal or written comments, or mail, fax, or email written comments, no later than the day of the hearing to: DHHS Legal Services, PO Box 95026, Lincoln, NE 68509-5026, (402) 742-2382 (fax) or dhhs.regulations@nebraska.gov, respectively.
+ A copy of the proposed changes is available online at http://www.sos.ne.gov, or by contacting DHHS at the mailing address or email above, or by phone at (402) 471-8417. The fiscal impact statement for these proposed changes may be obtained at the office of the Secretary of State, Regulations Division, 1201 N Street, Suite 120, Lincoln, NE 68508, or by calling (402) 471-2385.
+ Auxiliary aids or reasonable accommodations needed to participate in a hearing can be requested by calling (402) 471-8417. Individuals who are deaf or hard of hearing may call DHHS vi</description><pubDate>Tue, 22 Dec 2026 19:28:10 GMT</pubDate></item><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/5c14e5db66b236beb8dbadf8.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-5c14e5db66b236beb8dbadf8</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-21T21:10:18+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -11,6 +11,7 @@
  Prescription Monitoring

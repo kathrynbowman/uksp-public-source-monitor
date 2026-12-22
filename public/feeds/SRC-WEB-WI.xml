@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | WI</title><link>https://dsps.wi.gov/rules-statutes/pending-rules/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/869a286160e92e619351ae1d.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-869a286160e92e619351ae1d</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-18T17:45:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | WI</title><link>https://dsps.wi.gov/rules-statutes/pending-rules/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/d62bac5dcb063f51ca74fe68.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-d62bac5dcb063f51ca74fe68</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-22T19:28:18+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -160,7 +160,7 @@
+ Current Published Document
+ Current Status
+ SS 024-25: Pod 1 and 9 - Supervision of Physician Assistants
+-Drafting Rule
++EIA Comment Period
+ CR 26-029: Pod 1 and 10 - Podiatrists and Telehealth
+ Public Hearing Held
+ Psychology Examining Board</description><pubDate>Tue, 22 Dec 2026 19:28:18 GMT</pubDate></item><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/869a286160e92e619351ae1d.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-869a286160e92e619351ae1d</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-18T17:45:51+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -86,9 +86,9 @@
  Current Published Document

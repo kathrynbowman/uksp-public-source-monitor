@@ -1,5 +1,13 @@
 [
   {
+    "id": "d62bac5dcb063f51ca74fe68",
+    "observed_at": "2026-12-22T19:28:18+00:00",
+    "previous_sha256": "ec57886f56bdc87c5d7c5ed33551d0ba4482dbd3df82d2a2c9f60ac677aff5e5",
+    "current_sha256": "4dabc06b872b7a866d3a58b56afa43eceb59b5579eec49dee528cc734b6b4661",
+    "diff": "--- previous\n+++ current\n@@ -160,7 +160,7 @@\n Current Published Document\n Current Status\n SS 024-25: Pod 1 and 9 - Supervision of Physician Assistants\n-Drafting Rule\n+EIA Comment Period\n CR 26-029: Pod 1 and 10 - Podiatrists and Telehealth\n Public Hearing Held\n Psychology Examining Board",
+    "summary": "Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-22T19:28:18+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -160,7 +160,7 @@\n Current Published Document\n Current Status\n SS 024-25: Pod 1 and 9 - Supervision of Physician Assistants\n-Drafting Rule\n+EIA Comment Period\n CR 26-029: Pod 1 and 10 - Podiatrists and Telehealth\n Public Hearing Held\n Psychology Examining Board"
+  },
+  {
     "id": "869a286160e92e619351ae1d",
     "observed_at": "2026-12-18T17:45:51+00:00",
     "previous_sha256": "0f4088b76d600695be14b40fe4d353c1f44a368e4b83f49da413eb72cef86171",
