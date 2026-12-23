@@ -1,5 +1,13 @@
 [
   {
+    "id": "3667c4e3176086172d2f3385",
+    "observed_at": "2026-12-23T19:08:56+00:00",
+    "previous_sha256": "fa7f04cdd325a979c2d6e27b2301cec51e10fac0df36f5f14b69f90c1fc3ad16",
+    "current_sha256": "6504b5cfd411e71f82ba9010b5b06298a9e609b0cd63bdd3ce1f21847624ca8a",
+    "diff": "--- previous\n+++ current\n@@ -1,6 +1,6 @@\n State Register\n State Register\n-The December 16, 2026/Vol. XLVIII, Issue 50 of the State Register is now available.\n+The December 23, 2026/Vol. XLVIII, Issue 51 of the State Register is now available.\n see the latest\n Overview\n The Division of Administrative Rules provides vital web and publication services to all of the divisions within the Department of State as well as supporting New York's rule making process. DAR produces the weekly State Register that provides information on the rule making activities of state agencies. The division also is the official compiler of state agency rules and regulations (NYCRR) and it publishes information on the Great Seal of New York, the State Constitution, and other official state documents.\n@@ -41,8 +41,10 @@\n 2017\n 2016\n 2015\n-667\n+668\n results found\n+2026\n+December 23, 2026/Vol. XLVIII, Issue 51\n 2026\n December 16, 2026/Vol. XLVIII, Issue 50\n 2026\n@@ -61,5 +63,3 @@\n November 4, 2026/Vol. XLVIII, Issue 44\n State Rules\n October 28, 2026/Vol. XLVIII, Issue 43 Quarterly Index\n-2026\n-October 28, 2026/Vol. XLVIII, Issue 43",
+    "summary": "Unverified content difference detected at https://dos.ny.gov/state-register on 2026-12-23T19:08:56+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -1,6 +1,6 @@\n State Register\n State Register\n-The December 16, 2026/Vol. XLVIII, Issue 50 of the State Register is now available.\n+The December 23, 2026/Vol. XLVIII, Issue 51 of the State Register is now available.\n see the latest\n Overview\n The Division of Administrative Rules provides vital web and publication services to all of the divisions within the Department of State as well as supporting New York's rule making process. DAR produces the weekly State Register that provides information on the rule making activities of state agencies. The division also is the official compiler of state agency rules and regulations (NYCRR) and it publishes information on the Great Seal of New York, the State Constitution, and other official state documents.\n@@ -41,8 +41,10 @@\n 2017\n 2016\n 2015\n-667\n+668\n results found\n+2026\n+December 23, 2026/Vol. XLVIII, Issue 51\n 2026\n D"
+  },
+  {
     "id": "454f4c3f337419de6107c680",
     "observed_at": "2026-12-16T21:14:23+00:00",
     "previous_sha256": "87b4fe402023f481ec80e5753223ad3da9b27eafd987e172474767a1efdd4c85",

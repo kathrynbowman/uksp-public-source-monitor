@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-NH",
   "state_code": "NH",
   "official_url": "https://www.gc.nh.gov/rules/",
-  "last_checked_utc": "2026-12-22T19:28:11+00:00",
+  "last_checked_utc": "2026-12-23T19:08:54+00:00",
   "status": "UNCHANGED",
-  "last_success_utc": "2026-12-22T19:28:11+00:00",
+  "last_success_utc": "2026-12-23T19:08:54+00:00",
   "last_sha256": "c3ed0e35d6676a1617dae2dd8b7e0390a6de5e92ee3d6f11ec88c839d742135d",
   "last_error": null,
   "consecutive_failures": 0

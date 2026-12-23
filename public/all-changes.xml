@@ -1,5 +1,25 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/d62bac5dcb063f51ca74fe68.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-d62bac5dcb063f51ca74fe68</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-22T19:28:18+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/3667c4e3176086172d2f3385.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-3667c4e3176086172d2f3385</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-12-23T19:08:56+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -1,6 +1,6 @@
+ State Register
+ State Register
+-The December 16, 2026/Vol. XLVIII, Issue 50 of the State Register is now available.
++The December 23, 2026/Vol. XLVIII, Issue 51 of the State Register is now available.
+ see the latest
+ Overview
+ The Division of Administrative Rules provides vital web and publication services to all of the divisions within the Department of State as well as supporting New York's rule making process. DAR produces the weekly State Register that provides information on the rule making activities of state agencies. The division also is the official compiler of state agency rules and regulations (NYCRR) and it publishes information on the Great Seal of New York, the State Constitution, and other official state documents.
+@@ -41,8 +41,10 @@
+ 2017
+ 2016
+ 2015
+-667
++668
+ results found
++2026
++December 23, 2026/Vol. XLVIII, Issue 51
+ 2026
+ D</description><pubDate>Wed, 23 Dec 2026 19:08:56 GMT</pubDate></item><item><title>[Potential source change] WI | SRC-WEB-WI</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WI/d62bac5dcb063f51ca74fe68.html</link><guid isPermaLink="false">uksp-SRC-WEB-WI-d62bac5dcb063f51ca74fe68</guid><description>Unverified content difference detected at https://dsps.wi.gov/rules-statutes/pending-rules/ on 2026-12-22T19:28:18+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -160,7 +160,7 @@
  Current Published Document
