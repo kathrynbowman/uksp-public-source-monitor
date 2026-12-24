@@ -1,5 +1,13 @@
 [
   {
+    "id": "9171a3238a541e1376e40247",
+    "observed_at": "2026-12-24T18:57:19+00:00",
+    "previous_sha256": "7a973786ce5af83fcb3139f452c12a0f9b9375a576ef117bca4dc7f108f6aeb8",
+    "current_sha256": "9fb82c5c7f2d7d7d3c0f1678d377f471c3749581e155b5080bf3079267bdd2bd",
+    "diff": "--- previous\n+++ current\n@@ -6,8 +6,8 @@\n VIEW CURRENT ISSUE\n of the\n BULLETIN\n-Volume 56 Number 51\n-Saturday, December 19, 2026\n+Volume 56 Number 52\n+Saturday, December 26, 2026\n BROWSE\n CODE\n Select a Title\n@@ -155,6 +155,8 @@\n - Pages 7819-7994\n Number 51 - December 19, 2026\n - Pages 7995-8190\n+Number 52 - December 26, 2026\n+- Pages 8191-8340\n Volume 55\n Number 1 - January 4, 2025\n - Pages 1-230",
+    "summary": "Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-24T18:57:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -6,8 +6,8 @@\n VIEW CURRENT ISSUE\n of the\n BULLETIN\n-Volume 56 Number 51\n-Saturday, December 19, 2026\n+Volume 56 Number 52\n+Saturday, December 26, 2026\n BROWSE\n CODE\n Select a Title\n@@ -155,6 +155,8 @@\n - Pages 7819-7994\n Number 51 - December 19, 2026\n - Pages 7995-8190\n+Number 52 - December 26, 2026\n+- Pages 8191-8340\n Volume 55\n Number 1 - January 4, 2025\n - Pages 1-230"
+  },
+  {
     "id": "dad9031ed755bd6ccc672ca0",
     "observed_at": "2026-12-18T17:45:46+00:00",
     "previous_sha256": "643b3cc8621e0bd092f7172193a62ac7e77d715884c964bd4cee7f43d3f75432",

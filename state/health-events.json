@@ -1,5 +1,15 @@
 [
   {
+    "id": "49e59bdd7e80074c3c18412a",
+    "kind": "restored",
+    "state_code": "SD",
+    "source_id": "SRC-WEB-SD",
+    "source_url": "https://rules.sd.gov/",
+    "observed_at": "2026-12-24T18:57:27+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
     "id": "bdd62620469abc9aac636dce",
     "kind": "failure",
     "state_code": "SD",

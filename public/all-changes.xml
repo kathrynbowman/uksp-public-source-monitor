@@ -1,5 +1,38 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/3667c4e3176086172d2f3385.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-3667c4e3176086172d2f3385</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-12-23T19:08:56+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/9171a3238a541e1376e40247.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-9171a3238a541e1376e40247</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-24T18:57:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -6,8 +6,8 @@
+ VIEW CURRENT ISSUE
+ of the
+ BULLETIN
+-Volume 56 Number 51
+-Saturday, December 19, 2026
++Volume 56 Number 52
++Saturday, December 26, 2026
+ BROWSE
+ CODE
+ Select a Title
+@@ -155,6 +155,8 @@
+ - Pages 7819-7994
+ Number 51 - December 19, 2026
+ - Pages 7995-8190
++Number 52 - December 26, 2026
++- Pages 8191-8340
+ Volume 55
+ Number 1 - January 4, 2025
+ - Pages 1-230</description><pubDate>Thu, 24 Dec 2026 18:57:19 GMT</pubDate></item><item><title>[Potential source change] AZ | SRC-WEB-AZ</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-AZ/dc05e3ed0564a03bd60aefbd.html</link><guid isPermaLink="false">uksp-SRC-WEB-AZ-dc05e3ed0564a03bd60aefbd</guid><description>Unverified content difference detected at https://apps.azsos.gov/public_services/register/2026/contents.htm on 2026-12-24T18:56:53+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -28,6 +28,10 @@
+ Issue
+ Date
+ Pages
++Authenticated PDF
++Issue 52
++Friday, December 25, 2026
++p. 3385-3445
+ Authenticated PDF
+ Issue 51
+ Friday, December 18, 2026</description><pubDate>Thu, 24 Dec 2026 18:56:53 GMT</pubDate></item><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/3667c4e3176086172d2f3385.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-3667c4e3176086172d2f3385</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-12-23T19:08:56+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -1,6 +1,6 @@
  State Register
