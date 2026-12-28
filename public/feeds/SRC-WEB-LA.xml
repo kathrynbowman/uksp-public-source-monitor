@@ -1,5 +1,40 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | LA</title><link>https://www.pharmacy.la.gov/page/regulatory-projects</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] LA | SRC-WEB-LA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-LA/ee02bf0c03f2460c6a0d8c1f.html</link><guid isPermaLink="false">uksp-SRC-WEB-LA-ee02bf0c03f2460c6a0d8c1f</guid><description>Unverified content difference detected at https://www.pharmacy.la.gov/page/regulatory-projects on 2026-12-01T02:36:50+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | LA</title><link>https://www.pharmacy.la.gov/page/regulatory-projects</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] LA | SRC-WEB-LA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-LA/e2d736e4ee3197b4b049335f.html</link><guid isPermaLink="false">uksp-SRC-WEB-LA-e2d736e4ee3197b4b049335f</guid><description>Unverified content difference detected at https://www.pharmacy.la.gov/page/regulatory-projects on 2026-12-28T22:43:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -81,6 +81,9 @@
+ (Volume 52,
+ November edition
+ ) and takes effect on November 20, 2026.
++12-28-2026 -
++Annual Report
++on Rulemaking Activities for Calendar Year 2026 submitted.
+ 2026-08 - Emergency Medical Services (EMS) Agencies
+ [Source:
+ Regulatory Proposal 2026-D
+@@ -121,6 +124,9 @@
+ Louisiana Register
+ .
+ 11-30-2026 - Distributed electronic Notice of Rulemaking Activity.
++12-28-2026 -
++Annual Report
++on Rulemaking Activities for Calendar Year 2026 submitted.
+ 2026-07 - Pharmacy Interns Professional Experience
+ [Source:
+ Regulatory Proposal 2026-C
+@@ -174,6 +180,9 @@
+ (Volume 52,
+ October edition
+ ) and takes effect on October 20, 2026.
++12-28-2026 -
++Annual Report
++on Rulemaking Activities for Calendar Year 2026 submitted.
+ 2026-06 - Advertising
+ [Source:
+ Regulatory Proposal 2026-B
+@@ -227,6 +236,9 @@
+ (Volume 52,
+ October edition
+ ) and takes effect on </description><pubDate>Mon, 28 Dec 2026 22:43:19 GMT</pubDate></item><item><title>[Potential source change] LA | SRC-WEB-LA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-LA/ee02bf0c03f2460c6a0d8c1f.html</link><guid isPermaLink="false">uksp-SRC-WEB-LA-ee02bf0c03f2460c6a0d8c1f</guid><description>Unverified content difference detected at https://www.pharmacy.la.gov/page/regulatory-projects on 2026-12-01T02:36:50+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -114,6 +114,13 @@
  11-02-2026 -

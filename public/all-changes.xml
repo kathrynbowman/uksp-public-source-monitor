@@ -1,5 +1,59 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/9171a3238a541e1376e40247.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-9171a3238a541e1376e40247</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-24T18:57:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/900a5860ff1a7c30d3ddeef9.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-900a5860ff1a7c30d3ddeef9</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-28T22:43:34+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -11,10 +11,6 @@
+ Prescription Monitoring
+ OPR Home
+ Visit the Calendar Page
+-All Vermont Secretary of State offices are closing at 12 pm, Thursday 12/24 for the holiday. Offices will reopen for regular business hours, Monday 12/28.
+-A phishing scam is targeting licensees and business by email and phone, posing as the Office of Professional Regulation. These are not legitimate. You can always verify communications are legitimate by
+-contacting our office
+-.
+ Pharmacy Statutes, Rules &amp; Resources
+ The Board of Pharmacy, together with the Secretary of State’s Office of Professional Regulation (OPR), provide governance, oversight and enforcement for your profession. This page contains detailed information regarding applicable statutes and rules as well as additional resources.
+ Statutes &amp; Rules - OPR</description><pubDate>Mon, 28 Dec 2026 22:43:34 GMT</pubDate></item><item><title>[Potential source change] MD | SRC-WEB-MD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MD/9afdb8362c3c35e312025011.html</link><guid isPermaLink="false">uksp-SRC-WEB-MD-9afdb8362c3c35e312025011</guid><description>Unverified content difference detected at https://regs.maryland.gov/ on 2026-12-28T22:43:20+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -19,7 +19,7 @@
+ Agency Meeting and Hearing Notices
+ Other documents considered to be in the public interest
+ Order Print and PDF Copies
+-The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of December 21, 2026. The text appearing here is not the official text. While this text has been prepared from data created and maintained by the Division of State Documents, only the printed or electronic version of the text obtained directly from the Division of State Documents is official, valid, and enforceable under Maryland law.
++The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of December 28, 2026. The text appearing here is not the offi</description><pubDate>Mon, 28 Dec 2026 22:43:20 GMT</pubDate></item><item><title>[Potential source change] LA | SRC-WEB-LA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-LA/e2d736e4ee3197b4b049335f.html</link><guid isPermaLink="false">uksp-SRC-WEB-LA-e2d736e4ee3197b4b049335f</guid><description>Unverified content difference detected at https://www.pharmacy.la.gov/page/regulatory-projects on 2026-12-28T22:43:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -81,6 +81,9 @@
+ (Volume 52,
+ November edition
+ ) and takes effect on November 20, 2026.
++12-28-2026 -
++Annual Report
++on Rulemaking Activities for Calendar Year 2026 submitted.
+ 2026-08 - Emergency Medical Services (EMS) Agencies
+ [Source:
+ Regulatory Proposal 2026-D
+@@ -121,6 +124,9 @@
+ Louisiana Register
+ .
+ 11-30-2026 - Distributed electronic Notice of Rulemaking Activity.
++12-28-2026 -
++Annual Report
++on Rulemaking Activities for Calendar Year 2026 submitted.
+ 2026-07 - Pharmacy Interns Professional Experience
+ [Source:
+ Regulatory Proposal 2026-C
+@@ -174,6 +180,9 @@
+ (Volume 52,
+ October edition
+ ) and takes effect on October 20, 2026.
++12-28-2026 -
++Annual Report
++on Rulemaking Activities for Calendar Year 2026 submitted.
+ 2026-06 - Advertising
+ [Source:
+ Regulatory Proposal 2026-B
+@@ -227,6 +236,9 @@
+ (Volume 52,
+ October edition
+ ) and takes effect on </description><pubDate>Mon, 28 Dec 2026 22:43:19 GMT</pubDate></item><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/9171a3238a541e1376e40247.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-9171a3238a541e1376e40247</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-24T18:57:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -6,8 +6,8 @@
  VIEW CURRENT ISSUE

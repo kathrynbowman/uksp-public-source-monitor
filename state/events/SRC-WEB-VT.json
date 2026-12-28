@@ -1,5 +1,13 @@
 [
   {
+    "id": "900a5860ff1a7c30d3ddeef9",
+    "observed_at": "2026-12-28T22:43:34+00:00",
+    "previous_sha256": "f69d8abf54eb7ff02fbf2d1a4f446bf809a3b9aa7e3c458c60d1004d0074de2f",
+    "current_sha256": "cb5b50a3a88ca1f6d658826556b784d5d71b573fa5df634b9dbec403724661c7",
+    "diff": "--- previous\n+++ current\n@@ -11,10 +11,6 @@\n Prescription Monitoring\n OPR Home\n Visit the Calendar Page\n-All Vermont Secretary of State offices are closing at 12 pm, Thursday 12/24 for the holiday. Offices will reopen for regular business hours, Monday 12/28.\n-A phishing scam is targeting licensees and business by email and phone, posing as the Office of Professional Regulation. These are not legitimate. You can always verify communications are legitimate by\n-contacting our office\n-.\n Pharmacy Statutes, Rules & Resources\n The Board of Pharmacy, together with the Secretary of State’s Office of Professional Regulation (OPR), provide governance, oversight and enforcement for your profession. This page contains detailed information regarding applicable statutes and rules as well as additional resources.\n Statutes & Rules - OPR",
+    "summary": "Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-28T22:43:34+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -11,10 +11,6 @@\n Prescription Monitoring\n OPR Home\n Visit the Calendar Page\n-All Vermont Secretary of State offices are closing at 12 pm, Thursday 12/24 for the holiday. Offices will reopen for regular business hours, Monday 12/28.\n-A phishing scam is targeting licensees and business by email and phone, posing as the Office of Professional Regulation. These are not legitimate. You can always verify communications are legitimate by\n-contacting our office\n-.\n Pharmacy Statutes, Rules & Resources\n The Board of Pharmacy, together with the Secretary of State’s Office of Professional Regulation (OPR), provide governance, oversight and enforcement for your profession. This page contains detailed information regarding applicable statutes and rules as well as additional resources.\n Statutes & Rules - OPR"
+  },
+  {
     "id": "5c14e5db66b236beb8dbadf8",
     "observed_at": "2026-12-21T21:10:18+00:00",
     "previous_sha256": "397061d94d1a4728815c395ba72e082bb2f49ea1f2d4a76f1d5f09ce49361b4b",
