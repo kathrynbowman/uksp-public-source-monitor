@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-MD",
   "state_code": "MD",
   "official_url": "https://regs.maryland.gov/",
-  "last_checked_utc": "2026-12-28T22:43:20+00:00",
-  "status": "POTENTIAL_CHANGE",
-  "last_success_utc": "2026-12-28T22:43:20+00:00",
+  "last_checked_utc": "2026-12-29T20:10:01+00:00",
+  "status": "UNCHANGED",
+  "last_success_utc": "2026-12-29T20:10:01+00:00",
   "last_sha256": "87f1286734ede2865c2e70f1f3062e4d677086f18ddbc8a8da31f9213cd49083",
   "last_error": null,
   "consecutive_failures": 0

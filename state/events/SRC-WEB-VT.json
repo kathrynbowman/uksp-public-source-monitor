@@ -1,5 +1,13 @@
 [
   {
+    "id": "299d73b8a183ee95b94d73ba",
+    "observed_at": "2026-12-29T20:10:19+00:00",
+    "previous_sha256": "cb5b50a3a88ca1f6d658826556b784d5d71b573fa5df634b9dbec403724661c7",
+    "current_sha256": "49a1d2cab148ab3456d52d0d6c0a56b1507b17defff58797a83cad320873c017",
+    "diff": "--- previous\n+++ current\n@@ -11,6 +11,7 @@\n Prescription Monitoring\n OPR Home\n Visit the Calendar Page\n+All Vermont Secretary of State offices are closing at 2 pm, Thursday 12/31 for the holiday. Offices will reopen for regular business hours, Monday 1/4.\n Pharmacy Statutes, Rules & Resources\n The Board of Pharmacy, together with the Secretary of State’s Office of Professional Regulation (OPR), provide governance, oversight and enforcement for your profession. This page contains detailed information regarding applicable statutes and rules as well as additional resources.\n Statutes & Rules - OPR",
+    "summary": "Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-29T20:10:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -11,6 +11,7 @@\n Prescription Monitoring\n OPR Home\n Visit the Calendar Page\n+All Vermont Secretary of State offices are closing at 2 pm, Thursday 12/31 for the holiday. Offices will reopen for regular business hours, Monday 1/4.\n Pharmacy Statutes, Rules & Resources\n The Board of Pharmacy, together with the Secretary of State’s Office of Professional Regulation (OPR), provide governance, oversight and enforcement for your profession. This page contains detailed information regarding applicable statutes and rules as well as additional resources.\n Statutes & Rules - OPR"
+  },
+  {
     "id": "900a5860ff1a7c30d3ddeef9",
     "observed_at": "2026-12-28T22:43:34+00:00",
     "previous_sha256": "f69d8abf54eb7ff02fbf2d1a4f446bf809a3b9aa7e3c458c60d1004d0074de2f",

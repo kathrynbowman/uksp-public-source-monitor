@@ -1,2 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | ND</title><link>https://ndlegis.gov/prod/agency-rules/north-dakota-administrative-code/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language></channel></rss>
+<rss version="2.0"><channel><title>UKSP unverified source changes | ND</title><link>https://ndlegis.gov/prod/agency-rules/north-dakota-administrative-code/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] ND | SRC-WEB-ND</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-ND/b69b14728ed39e86f4d303bc.html</link><guid isPermaLink="false">uksp-SRC-WEB-ND-b69b14728ed39e86f4d303bc</guid><description>Unverified content difference detected at https://ndlegis.gov/prod/agency-rules/north-dakota-administrative-code/ on 2026-12-29T20:10:07+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -2089,11 +2089,11 @@
+ Solid Waste Management Planning
+ 33.1-20-18
+ Solid Waste Management Fund
+-Article 33.1-21 - Cesspools, Septic Tanks, Privies
++Article 33.1-21 - Septic Tanks and Onsite Wastewater Treatment Systems
+ Chapter
+ Chapter Name
+ 33.1-21-01
+-Onsite Wastewater Treatment System Installers Licensing
++Onsite Wastewater Treatment Systems
+ 33.1-21-02
+ Servicing of Septic or Holding Tanks, Privies, or Portable Restrooms
+ Article 33.1-22 - [Reserved]</description><pubDate>Tue, 29 Dec 2026 20:10:07 GMT</pubDate></item></channel></rss>

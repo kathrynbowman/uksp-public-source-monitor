@@ -1,5 +1,29 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/900a5860ff1a7c30d3ddeef9.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-900a5860ff1a7c30d3ddeef9</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-28T22:43:34+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/299d73b8a183ee95b94d73ba.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-299d73b8a183ee95b94d73ba</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-29T20:10:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -11,6 +11,7 @@
+ Prescription Monitoring
+ OPR Home
+ Visit the Calendar Page
++All Vermont Secretary of State offices are closing at 2 pm, Thursday 12/31 for the holiday. Offices will reopen for regular business hours, Monday 1/4.
+ Pharmacy Statutes, Rules &amp; Resources
+ The Board of Pharmacy, together with the Secretary of State’s Office of Professional Regulation (OPR), provide governance, oversight and enforcement for your profession. This page contains detailed information regarding applicable statutes and rules as well as additional resources.
+ Statutes &amp; Rules - OPR</description><pubDate>Tue, 29 Dec 2026 20:10:19 GMT</pubDate></item><item><title>[Potential source change] ND | SRC-WEB-ND</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-ND/b69b14728ed39e86f4d303bc.html</link><guid isPermaLink="false">uksp-SRC-WEB-ND-b69b14728ed39e86f4d303bc</guid><description>Unverified content difference detected at https://ndlegis.gov/prod/agency-rules/north-dakota-administrative-code/ on 2026-12-29T20:10:07+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -2089,11 +2089,11 @@
+ Solid Waste Management Planning
+ 33.1-20-18
+ Solid Waste Management Fund
+-Article 33.1-21 - Cesspools, Septic Tanks, Privies
++Article 33.1-21 - Septic Tanks and Onsite Wastewater Treatment Systems
+ Chapter
+ Chapter Name
+ 33.1-21-01
+-Onsite Wastewater Treatment System Installers Licensing
++Onsite Wastewater Treatment Systems
+ 33.1-21-02
+ Servicing of Septic or Holding Tanks, Privies, or Portable Restrooms
+ Article 33.1-22 - [Reserved]</description><pubDate>Tue, 29 Dec 2026 20:10:07 GMT</pubDate></item><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/900a5860ff1a7c30d3ddeef9.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-900a5860ff1a7c30d3ddeef9</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-28T22:43:34+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -11,10 +11,6 @@
  Prescription Monitoring

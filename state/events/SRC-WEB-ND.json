@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "b69b14728ed39e86f4d303bc",
+    "observed_at": "2026-12-29T20:10:07+00:00",
+    "previous_sha256": "c9e23352ea38f1488a282e40af4a8e33cef5ebce579719891431c0c365f38c54",
+    "current_sha256": "75b1b35d5b7c42e84c11177a0354335273bad20325cc0cd6816117b8ee8b1509",
+    "diff": "--- previous\n+++ current\n@@ -2089,11 +2089,11 @@\n Solid Waste Management Planning\n 33.1-20-18\n Solid Waste Management Fund\n-Article 33.1-21 - Cesspools, Septic Tanks, Privies\n+Article 33.1-21 - Septic Tanks and Onsite Wastewater Treatment Systems\n Chapter\n Chapter Name\n 33.1-21-01\n-Onsite Wastewater Treatment System Installers Licensing\n+Onsite Wastewater Treatment Systems\n 33.1-21-02\n Servicing of Septic or Holding Tanks, Privies, or Portable Restrooms\n Article 33.1-22 - [Reserved]",
+    "summary": "Unverified content difference detected at https://ndlegis.gov/prod/agency-rules/north-dakota-administrative-code/ on 2026-12-29T20:10:07+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -2089,11 +2089,11 @@\n Solid Waste Management Planning\n 33.1-20-18\n Solid Waste Management Fund\n-Article 33.1-21 - Cesspools, Septic Tanks, Privies\n+Article 33.1-21 - Septic Tanks and Onsite Wastewater Treatment Systems\n Chapter\n Chapter Name\n 33.1-21-01\n-Onsite Wastewater Treatment System Installers Licensing\n+Onsite Wastewater Treatment Systems\n 33.1-21-02\n Servicing of Septic or Holding Tanks, Privies, or Portable Restrooms\n Article 33.1-22 - [Reserved]"
+  }
+]
