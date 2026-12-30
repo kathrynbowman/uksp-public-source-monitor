@@ -1,5 +1,15 @@
 [
   {
+    "id": "1278844f0083c21553973d12",
+    "kind": "failure",
+    "state_code": "IA",
+    "source_id": "SRC-WEB-IA",
+    "source_url": "https://dial.iowa.gov/licenses/health-professions/pharmacy/pharmacy-laws-rules",
+    "observed_at": "2026-12-30T23:30:29+00:00",
+    "error": "403 Client Error: Forbidden for url: https://dial.iowa.gov/licenses/health-professions/pharmacy/pharmacy-laws-rules",
+    "consecutive_failures": 1
+  },
+  {
     "id": "49e59bdd7e80074c3c18412a",
     "kind": "restored",
     "state_code": "SD",

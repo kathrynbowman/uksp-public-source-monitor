@@ -2,10 +2,10 @@
   "source_id": "SRC-WEB-WY",
   "state_code": "WY",
   "official_url": "https://pharmacyboard.wyo.gov/laws",
-  "last_checked_utc": "2026-12-29T20:10:22+00:00",
-  "status": "UNCHANGED",
-  "last_success_utc": "2026-12-29T20:10:22+00:00",
-  "last_sha256": "f99259daeafb81f049d02ea206a1944206fa354192efc360198afb99fd2989ee",
+  "last_checked_utc": "2026-12-30T23:30:29+00:00",
+  "status": "POTENTIAL_CHANGE",
+  "last_success_utc": "2026-12-30T23:30:29+00:00",
+  "last_sha256": "b2c193e29d934426527c609b8ca159a84b116cbbe695a88d1007894ee555a2ae",
   "last_error": null,
   "consecutive_failures": 0
 }

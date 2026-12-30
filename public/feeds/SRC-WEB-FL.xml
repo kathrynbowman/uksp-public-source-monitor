@@ -1,5 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | FL</title><link>https://dos.fl.gov/offices/administrative-code-and-register/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] FL | SRC-WEB-FL</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-FL/105a08777d937cea996f6a57.html</link><guid isPermaLink="false">uksp-SRC-WEB-FL-105a08777d937cea996f6a57</guid><description>Unverified content difference detected at https://dos.fl.gov/offices/administrative-code-and-register/ on 2026-11-21T13:22:57+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | FL</title><link>https://dos.fl.gov/offices/administrative-code-and-register/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] FL | SRC-WEB-FL</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-FL/281cd3d76cb4fd8eef047b22.html</link><guid isPermaLink="false">uksp-SRC-WEB-FL-281cd3d76cb4fd8eef047b22</guid><description>Unverified content difference detected at https://dos.fl.gov/offices/administrative-code-and-register/ on 2026-12-30T23:29:58+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -41,8 +41,8 @@
+ Legislative Affairs
+ External Affairs
+ Election Crimes and Security
+-Ron DeSantis, Governor
+-Jennifer Kennedy, Interim Secretary of State
++Ron DeSantis , Governor
++Jennifer Kennedy , Interim Secretary of State
+ Privacy Policy
+ Accessibility
+ Site Map</description><pubDate>Wed, 30 Dec 2026 23:29:58 GMT</pubDate></item><item><title>[Potential source change] FL | SRC-WEB-FL</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-FL/105a08777d937cea996f6a57.html</link><guid isPermaLink="false">uksp-SRC-WEB-FL-105a08777d937cea996f6a57</guid><description>Unverified content difference detected at https://dos.fl.gov/offices/administrative-code-and-register/ on 2026-11-21T13:22:57+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -42,7 +42,7 @@
  External Affairs

@@ -1,2 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | WY</title><link>https://pharmacyboard.wyo.gov/laws</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language></channel></rss>
+<rss version="2.0"><channel><title>UKSP unverified source changes | WY</title><link>https://pharmacyboard.wyo.gov/laws</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] WY | SRC-WEB-WY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WY/dd9c1abac0bf59b5a8dec97a.html</link><guid isPermaLink="false">uksp-SRC-WEB-WY-dd9c1abac0bf59b5a8dec97a</guid><description>Unverified content difference detected at https://pharmacyboard.wyo.gov/laws on 2026-12-30T23:30:29+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -82,26 +82,7 @@
+ REPEALED
+ Chapter 7 Administrative Inspections
+ Chapter 8 Prescription Drug Monitoring Program
+-(**
+-Proposed Revisions
+-**)
+ Chapter 9 Opioid Prescription Limits
+ Chapter 10 Issuing and Dispensing Prescriptions for Controlled Substances
+-Proposed Wyoming Controlled Substances Act Rules Revisions
+-The Wyoming State Board of Pharmacy proposes to amend Chapter 8: Prescription Drug Monitoring Program, of the Wyoming Controlled Substances Act Rules and Regulations to simplify data retention in the controlled substance prescription tracking program.
+-As required by Wyoming Statute § 16-3-103(a)(i)(G), these rules meet minimum substantive state statutory requirements.
+-Chapter 8: Prescription Drug Monitoring Program
+-Section 8(c) is revised so that records shall be maintained in the database for five (5) years. Currently, records that are older than</description><pubDate>Wed, 30 Dec 2026 23:30:29 GMT</pubDate></item></channel></rss>

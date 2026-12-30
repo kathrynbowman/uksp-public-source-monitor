@@ -1,5 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/299d73b8a183ee95b94d73ba.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-299d73b8a183ee95b94d73ba</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-29T20:10:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WY | SRC-WEB-WY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WY/dd9c1abac0bf59b5a8dec97a.html</link><guid isPermaLink="false">uksp-SRC-WEB-WY-dd9c1abac0bf59b5a8dec97a</guid><description>Unverified content difference detected at https://pharmacyboard.wyo.gov/laws on 2026-12-30T23:30:29+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -82,26 +82,7 @@
+ REPEALED
+ Chapter 7 Administrative Inspections
+ Chapter 8 Prescription Drug Monitoring Program
+-(**
+-Proposed Revisions
+-**)
+ Chapter 9 Opioid Prescription Limits
+ Chapter 10 Issuing and Dispensing Prescriptions for Controlled Substances
+-Proposed Wyoming Controlled Substances Act Rules Revisions
+-The Wyoming State Board of Pharmacy proposes to amend Chapter 8: Prescription Drug Monitoring Program, of the Wyoming Controlled Substances Act Rules and Regulations to simplify data retention in the controlled substance prescription tracking program.
+-As required by Wyoming Statute § 16-3-103(a)(i)(G), these rules meet minimum substantive state statutory requirements.
+-Chapter 8: Prescription Drug Monitoring Program
+-Section 8(c) is revised so that records shall be maintained in the database for five (5) years. Currently, records that are older than</description><pubDate>Wed, 30 Dec 2026 23:30:29 GMT</pubDate></item><item><title>[Potential source change] NY | SRC-WEB-NY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-NY/fcd7ed3fd3878fcd2ebd5649.html</link><guid isPermaLink="false">uksp-SRC-WEB-NY-fcd7ed3fd3878fcd2ebd5649</guid><description>Unverified content difference detected at https://dos.ny.gov/state-register on 2026-12-30T23:30:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -1,6 +1,6 @@
+ State Register
+ State Register
+-The December 23, 2026/Vol. XLVIII, Issue 51 of the State Register is now available.
++The December 30, 2026/Vol. XLVIII, Issue 52 of the State Register is now available.
+ see the latest
+ Overview
+ The Division of Administrative Rules provides vital web and publication services to all of the divisions within the Department of State as well as supporting New York's rule making process. DAR produces the weekly State Register that provides information on the rule making activities of state agencies. The division also is the official compiler of state agency rules and regulations (NYCRR) and it publishes information on the Great Seal of New York, the State Constitution, and other official state documents.
+@@ -41,8 +41,10 @@
+ 2017
+ 2016
+ 2015
+-668
++669
+ results found
++2026
++December 30, 2026/Vol. XLVIII, Issue 52
+ 2026
+ D</description><pubDate>Wed, 30 Dec 2026 23:30:19 GMT</pubDate></item><item><title>[Potential source change] FL | SRC-WEB-FL</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-FL/281cd3d76cb4fd8eef047b22.html</link><guid isPermaLink="false">uksp-SRC-WEB-FL-281cd3d76cb4fd8eef047b22</guid><description>Unverified content difference detected at https://dos.fl.gov/offices/administrative-code-and-register/ on 2026-12-30T23:29:58+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -41,8 +41,8 @@
+ Legislative Affairs
+ External Affairs
+ Election Crimes and Security
+-Ron DeSantis, Governor
+-Jennifer Kennedy, Interim Secretary of State
++Ron DeSantis , Governor
++Jennifer Kennedy , Interim Secretary of State
+ Privacy Policy
+ Accessibility
+ Site Map</description><pubDate>Wed, 30 Dec 2026 23:29:58 GMT</pubDate></item><item><title>[Potential source change] CO | SRC-WEB-CO</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-CO/c6e21f4edcb925edb055379d.html</link><guid isPermaLink="false">uksp-SRC-WEB-CO-c6e21f4edcb925edb055379d</guid><description>Unverified content difference detected at https://www.sos.state.co.us/CCR/Welcome.do on 2026-12-30T23:29:56+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -17,7 +17,7 @@
+ Notices of rulemaking, proposed rules, new and amended rules, and Attorney General rules opinions are published twice monthly
+ in the companion publication, the Colorado Register.
+ The Code of Colorado Regulations is current with administrative rules effective on or before
+-11/13/2026.
++11/29/2026.
+ Search
+ - to get a rule PDF.
+ Browse</description><pubDate>Wed, 30 Dec 2026 23:29:56 GMT</pubDate></item><item><title>[Potential source change] VT | SRC-WEB-VT</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-VT/299d73b8a183ee95b94d73ba.html</link><guid isPermaLink="false">uksp-SRC-WEB-VT-299d73b8a183ee95b94d73ba</guid><description>Unverified content difference detected at https://sos.vermont.gov/pharmacy/statutes-rules-resources on 2026-12-29T20:10:19+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -11,6 +11,7 @@
  Prescription Monitoring
