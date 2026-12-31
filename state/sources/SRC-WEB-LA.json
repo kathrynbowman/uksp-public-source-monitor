@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-LA",
   "state_code": "LA",
   "official_url": "https://www.pharmacy.la.gov/page/regulatory-projects",
-  "last_checked_utc": "2026-12-30T23:30:09+00:00",
+  "last_checked_utc": "2026-12-31T19:59:08+00:00",
   "status": "UNCHANGED",
-  "last_success_utc": "2026-12-30T23:30:09+00:00",
+  "last_success_utc": "2026-12-31T19:59:08+00:00",
   "last_sha256": "7964190e5decd077fdfad7b73cb3db7099dc0d220f3157435e2655f108d3d2eb",
   "last_error": null,
   "consecutive_failures": 0

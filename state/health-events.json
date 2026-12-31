@@ -1,5 +1,25 @@
 [
   {
+    "id": "808c2749433f9dabc66df839",
+    "kind": "failure",
+    "state_code": "MT",
+    "source_id": "SRC-WEB-MT",
+    "source_url": "https://boards.bsd.dli.mt.gov/pharmacy/regulations/rule-notices",
+    "observed_at": "2026-12-31T19:59:33+00:00",
+    "error": "HTTPSConnectionPool(host='boards.bsd.dli.mt.gov', port=443): Max retries exceeded with url: /pharmacy/regulations/rule-notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='boards.bsd.dli.mt.gov', port=443) at 0x7f1935cac710>, 'Connection to boards.bsd.dli.mt.gov timed out. (connect timeout=8)'))",
+    "consecutive_failures": 1
+  },
+  {
+    "id": "bedd1256d218cdb5deddf6a1",
+    "kind": "failure",
+    "state_code": "AL",
+    "source_id": "SRC-WEB-AL",
+    "source_url": "https://albop.com/statutes-rules/",
+    "observed_at": "2026-12-31T19:59:33+00:00",
+    "error": "Too little usable text to form a trustworthy baseline",
+    "consecutive_failures": 1
+  },
+  {
     "id": "1278844f0083c21553973d12",
     "kind": "failure",
     "state_code": "IA",

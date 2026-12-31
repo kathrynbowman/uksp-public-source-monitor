@@ -1,5 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] WY | SRC-WEB-WY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WY/dd9c1abac0bf59b5a8dec97a.html</link><guid isPermaLink="false">uksp-SRC-WEB-WY-dd9c1abac0bf59b5a8dec97a</guid><description>Unverified content difference detected at https://pharmacyboard.wyo.gov/laws on 2026-12-30T23:30:29+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/292749130dc2d277c255852e.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-292749130dc2d277c255852e</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-31T19:59:25+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -6,8 +6,8 @@
+ VIEW CURRENT ISSUE
+ of the
+ BULLETIN
+-Volume 56 Number 52
+-Saturday, December 26, 2026
++Volume 57 Number 1
++Saturday, January 2, 2027
+ BROWSE
+ CODE
+ Select a Title
+@@ -52,6 +52,9 @@
+ 237 JUVENILE RULES
+ 246 MINOR COURT CIVIL RULES
+ BULLETIN
++Volume 57
++Number 1 - January 2, 2027
++- Pages 1-164
+ Volume 56
+ Number 1 - January 3, 2026
+ - Pages 1-200</description><pubDate>Thu, 31 Dec 2026 19:59:25 GMT</pubDate></item><item><title>[Potential source change] WY | SRC-WEB-WY</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-WY/dd9c1abac0bf59b5a8dec97a.html</link><guid isPermaLink="false">uksp-SRC-WEB-WY-dd9c1abac0bf59b5a8dec97a</guid><description>Unverified content difference detected at https://pharmacyboard.wyo.gov/laws on 2026-12-30T23:30:29+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -82,26 +82,7 @@
  REPEALED
