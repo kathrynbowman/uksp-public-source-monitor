@@ -1,5 +1,13 @@
 [
   {
+    "id": "06e2373b05fdf4384eff8795",
+    "observed_at": "2027-01-01T20:03:38+00:00",
+    "previous_sha256": "b14455caf29fb7d96b08e9c6cb388f56bc96d44a59ea627fd1f6662c3b50e4ee",
+    "current_sha256": "7e7fbc1e38be1efb48667679a6e26b0995e8817bdc98582c8ada6dc7d6397dd7",
+    "diff": "--- previous\n+++ current\n@@ -136,7 +136,7 @@\n Make Text Size Bigger\n Built by the\n Government Information Center\n-©MMXXVI\n+©MMXXVII\n Delaware.gov\n -\n Hide state footer menu",
+    "summary": "Unverified content difference detected at https://dpr.delaware.gov/boards/pharmacy/ on 2027-01-01T20:03:38+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -136,7 +136,7 @@\n Make Text Size Bigger\n Built by the\n Government Information Center\n-©MMXXVI\n+©MMXXVII\n Delaware.gov\n -\n Hide state footer menu"
+  },
+  {
     "id": "412bbcfe9c39a2bac431c1d4",
     "observed_at": "2026-11-16T15:29:53+00:00",
     "previous_sha256": "75e513142e83592d212ad6f889c4770c03a668019d61be36e85602e85383e2a7",

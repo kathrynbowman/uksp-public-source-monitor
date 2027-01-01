@@ -2,9 +2,9 @@
   "source_id": "SRC-WEB-VT",
   "state_code": "VT",
   "official_url": "https://sos.vermont.gov/pharmacy/statutes-rules-resources",
-  "last_checked_utc": "2026-12-31T19:59:29+00:00",
+  "last_checked_utc": "2027-01-01T20:03:57+00:00",
   "status": "UNCHANGED",
-  "last_success_utc": "2026-12-31T19:59:29+00:00",
+  "last_success_utc": "2027-01-01T20:03:57+00:00",
   "last_sha256": "49a1d2cab148ab3456d52d0d6c0a56b1507b17defff58797a83cad320873c017",
   "last_error": null,
   "consecutive_failures": 0

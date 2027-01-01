@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | FL</title><link>https://dos.fl.gov/offices/administrative-code-and-register/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] FL | SRC-WEB-FL</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-FL/281cd3d76cb4fd8eef047b22.html</link><guid isPermaLink="false">uksp-SRC-WEB-FL-281cd3d76cb4fd8eef047b22</guid><description>Unverified content difference detected at https://dos.fl.gov/offices/administrative-code-and-register/ on 2026-12-30T23:29:58+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | FL</title><link>https://dos.fl.gov/offices/administrative-code-and-register/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] FL | SRC-WEB-FL</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-FL/58991d0800fec1e6883d3698.html</link><guid isPermaLink="false">uksp-SRC-WEB-FL-58991d0800fec1e6883d3698</guid><description>Unverified content difference detected at https://dos.fl.gov/offices/administrative-code-and-register/ on 2027-01-01T20:03:38+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -51,7 +51,7 @@
+ Submit a public records request.
+ Under Florida law, e-mail addresses are public records. If you do not want your e-mail address released in response to a public records request, do not send electronic mail to this entity. Instead, contact this office by phone or in writing.
+ Copyright
+-© 2026 State of Florida, Florida Department of State.
++© 2027 State of Florida, Florida Department of State.
+ Florida Department of State
+ Phone: 850.245.6500
+ R.A. Gray Building</description><pubDate>Fri, 01 Jan 2027 20:03:38 GMT</pubDate></item><item><title>[Potential source change] FL | SRC-WEB-FL</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-FL/281cd3d76cb4fd8eef047b22.html</link><guid isPermaLink="false">uksp-SRC-WEB-FL-281cd3d76cb4fd8eef047b22</guid><description>Unverified content difference detected at https://dos.fl.gov/offices/administrative-code-and-register/ on 2026-12-30T23:29:58+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -41,8 +41,8 @@
  Legislative Affairs

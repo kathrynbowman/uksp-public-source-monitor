@@ -1,5 +1,25 @@
 [
   {
+    "id": "1bd951c06128d9581d88be5e",
+    "kind": "restored",
+    "state_code": "MT",
+    "source_id": "SRC-WEB-MT",
+    "source_url": "https://boards.bsd.dli.mt.gov/pharmacy/regulations/rule-notices",
+    "observed_at": "2027-01-01T20:04:00+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
+    "id": "69f65f17a651da12d96b1a93",
+    "kind": "restored",
+    "state_code": "AL",
+    "source_id": "SRC-WEB-AL",
+    "source_url": "https://albop.com/statutes-rules/",
+    "observed_at": "2027-01-01T20:04:00+00:00",
+    "error": "",
+    "consecutive_failures": 0
+  },
+  {
     "id": "808c2749433f9dabc66df839",
     "kind": "failure",
     "state_code": "MT",

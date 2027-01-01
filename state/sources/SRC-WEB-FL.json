@@ -2,10 +2,10 @@
   "source_id": "SRC-WEB-FL",
   "state_code": "FL",
   "official_url": "https://dos.fl.gov/offices/administrative-code-and-register/",
-  "last_checked_utc": "2026-12-31T19:59:02+00:00",
-  "status": "UNCHANGED",
-  "last_success_utc": "2026-12-31T19:59:02+00:00",
-  "last_sha256": "894c30f099b3265d183bc7cbdec71a6bdc08e37a68acd8835e54bdae21cb01f3",
+  "last_checked_utc": "2027-01-01T20:03:38+00:00",
+  "status": "POTENTIAL_CHANGE",
+  "last_success_utc": "2027-01-01T20:03:38+00:00",
+  "last_sha256": "376711fa1cdcadc8547b8eb7d3aca75e891193b50605ae320db61839b8f8d7e6",
   "last_error": null,
   "consecutive_failures": 0
 }

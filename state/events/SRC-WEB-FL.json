@@ -1,5 +1,13 @@
 [
   {
+    "id": "58991d0800fec1e6883d3698",
+    "observed_at": "2027-01-01T20:03:38+00:00",
+    "previous_sha256": "894c30f099b3265d183bc7cbdec71a6bdc08e37a68acd8835e54bdae21cb01f3",
+    "current_sha256": "376711fa1cdcadc8547b8eb7d3aca75e891193b50605ae320db61839b8f8d7e6",
+    "diff": "--- previous\n+++ current\n@@ -51,7 +51,7 @@\n Submit a public records request.\n Under Florida law, e-mail addresses are public records. If you do not want your e-mail address released in response to a public records request, do not send electronic mail to this entity. Instead, contact this office by phone or in writing.\n Copyright\n-© 2026 State of Florida, Florida Department of State.\n+© 2027 State of Florida, Florida Department of State.\n Florida Department of State\n Phone: 850.245.6500\n R.A. Gray Building",
+    "summary": "Unverified content difference detected at https://dos.fl.gov/offices/administrative-code-and-register/ on 2027-01-01T20:03:38+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -51,7 +51,7 @@\n Submit a public records request.\n Under Florida law, e-mail addresses are public records. If you do not want your e-mail address released in response to a public records request, do not send electronic mail to this entity. Instead, contact this office by phone or in writing.\n Copyright\n-© 2026 State of Florida, Florida Department of State.\n+© 2027 State of Florida, Florida Department of State.\n Florida Department of State\n Phone: 850.245.6500\n R.A. Gray Building"
+  },
+  {
     "id": "281cd3d76cb4fd8eef047b22",
     "observed_at": "2026-12-30T23:29:58+00:00",
     "previous_sha256": "374b27bf173c81fd4c2de2a6a40fbc8e5404a469bc99c6a01b528328c99a3794",

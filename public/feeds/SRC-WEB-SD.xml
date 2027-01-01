@@ -1,5 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | SD</title><link>https://rules.sd.gov/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] SD | SRC-WEB-SD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-SD/a053265eecb65f0bce779036.html</link><guid isPermaLink="false">uksp-SRC-WEB-SD-a053265eecb65f0bce779036</guid><description>Unverified content difference detected at https://rules.sd.gov/ on 2026-12-04T20:59:39+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | SD</title><link>https://rules.sd.gov/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] SD | SRC-WEB-SD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-SD/1bb09d372d39168692261af3.html</link><guid isPermaLink="false">uksp-SRC-WEB-SD-1bb09d372d39168692261af3</guid><description>Unverified content difference detected at https://rules.sd.gov/ on 2027-01-01T20:03:55+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -57,7 +57,6 @@
+ Governor's Office of Economic Development
+ (13)
+ Department of Health
+-(1)
+ Department of Human Services
+ Department of Labor and Regulation
+ Department of Military</description><pubDate>Fri, 01 Jan 2027 20:03:55 GMT</pubDate></item><item><title>[Potential source change] SD | SRC-WEB-SD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-SD/a053265eecb65f0bce779036.html</link><guid isPermaLink="false">uksp-SRC-WEB-SD-a053265eecb65f0bce779036</guid><description>Unverified content difference detected at https://rules.sd.gov/ on 2026-12-04T20:59:39+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -54,7 +54,6 @@
  Department of Corrections

@@ -1,5 +1,53 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/292749130dc2d277c255852e.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-292749130dc2d277c255852e</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-31T19:59:25+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified regulatory-source content changes — all jurisdictions</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/health.json</link><description>Unverified webpage differences, not legal findings; review original government sources.</description><language>en-us</language><item><title>[Potential source change] SD | SRC-WEB-SD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-SD/1bb09d372d39168692261af3.html</link><guid isPermaLink="false">uksp-SRC-WEB-SD-1bb09d372d39168692261af3</guid><description>Unverified content difference detected at https://rules.sd.gov/ on 2027-01-01T20:03:55+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -57,7 +57,6 @@
+ Governor's Office of Economic Development
+ (13)
+ Department of Health
+-(1)
+ Department of Human Services
+ Department of Labor and Regulation
+ Department of Military</description><pubDate>Fri, 01 Jan 2027 20:03:55 GMT</pubDate></item><item><title>[Potential source change] MD | SRC-WEB-MD</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-MD/0ca76a7bf80dfedbbbf962ec.html</link><guid isPermaLink="false">uksp-SRC-WEB-MD-0ca76a7bf80dfedbbbf962ec</guid><description>Unverified content difference detected at https://regs.maryland.gov/ on 2027-01-01T20:03:45+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -19,7 +19,7 @@
+ Agency Meeting and Hearing Notices
+ Other documents considered to be in the public interest
+ Order Print and PDF Copies
+-The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of December 28, 2026. The text appearing here is not the official text. While this text has been prepared from data created and maintained by the Division of State Documents, only the printed or electronic version of the text obtained directly from the Division of State Documents is official, valid, and enforceable under Maryland law.
++The text appearing here was produced from materials provided by the Division of State Documents, Office of the Secretary of State, State of Maryland, and is current as of January 01, 2027. The text appearing here is not the offic</description><pubDate>Fri, 01 Jan 2027 20:03:45 GMT</pubDate></item><item><title>[Potential source change] DE | SRC-WEB-DE</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-DE/06e2373b05fdf4384eff8795.html</link><guid isPermaLink="false">uksp-SRC-WEB-DE-06e2373b05fdf4384eff8795</guid><description>Unverified content difference detected at https://dpr.delaware.gov/boards/pharmacy/ on 2027-01-01T20:03:38+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -136,7 +136,7 @@
+ Make Text Size Bigger
+ Built by the
+ Government Information Center
+-©MMXXVI
++©MMXXVII
+ Delaware.gov
+ -
+ Hide state footer menu</description><pubDate>Fri, 01 Jan 2027 20:03:38 GMT</pubDate></item><item><title>[Potential source change] FL | SRC-WEB-FL</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-FL/58991d0800fec1e6883d3698.html</link><guid isPermaLink="false">uksp-SRC-WEB-FL-58991d0800fec1e6883d3698</guid><description>Unverified content difference detected at https://dos.fl.gov/offices/administrative-code-and-register/ on 2027-01-01T20:03:38+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -51,7 +51,7 @@
+ Submit a public records request.
+ Under Florida law, e-mail addresses are public records. If you do not want your e-mail address released in response to a public records request, do not send electronic mail to this entity. Instead, contact this office by phone or in writing.
+ Copyright
+-© 2026 State of Florida, Florida Department of State.
++© 2027 State of Florida, Florida Department of State.
+ Florida Department of State
+ Phone: 850.245.6500
+ R.A. Gray Building</description><pubDate>Fri, 01 Jan 2027 20:03:38 GMT</pubDate></item><item><title>[Potential source change] AZ | SRC-WEB-AZ</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-AZ/bc8d09bcbe727667a503f017.html</link><guid isPermaLink="false">uksp-SRC-WEB-AZ-bc8d09bcbe727667a503f017</guid><description>Unverified content difference detected at https://apps.azsos.gov/public_services/register/2026/contents.htm on 2027-01-01T20:03:36+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -28,6 +28,10 @@
+ Issue
+ Date
+ Pages
++Authenticated PDF
++Issue 1
++Friday, January 1, 2027
++p. 1-64
+ Authenticated PDF
+ Issue 52
+ Friday, December 25, 2026</description><pubDate>Fri, 01 Jan 2027 20:03:36 GMT</pubDate></item><item><title>[Potential source change] PA | SRC-WEB-PA</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-PA/292749130dc2d277c255852e.html</link><guid isPermaLink="false">uksp-SRC-WEB-PA-292749130dc2d277c255852e</guid><description>Unverified content difference detected at https://pacodeandbulletin.gov/ on 2026-12-31T19:59:25+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -6,8 +6,8 @@
  VIEW CURRENT ISSUE

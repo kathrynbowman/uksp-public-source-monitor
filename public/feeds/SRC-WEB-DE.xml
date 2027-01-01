@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>UKSP unverified source changes | DE</title><link>https://dpr.delaware.gov/boards/pharmacy/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] DE | SRC-WEB-DE</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-DE/412bbcfe9c39a2bac431c1d4.html</link><guid isPermaLink="false">uksp-SRC-WEB-DE-412bbcfe9c39a2bac431c1d4</guid><description>Unverified content difference detected at https://dpr.delaware.gov/boards/pharmacy/ on 2026-11-16T15:29:53+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
+<rss version="2.0"><channel><title>UKSP unverified source changes | DE</title><link>https://dpr.delaware.gov/boards/pharmacy/</link><description>Unverified webpage revisions only; never legal determinations</description><language>en-us</language><item><title>[Potential source change] DE | SRC-WEB-DE</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-DE/06e2373b05fdf4384eff8795.html</link><guid isPermaLink="false">uksp-SRC-WEB-DE-06e2373b05fdf4384eff8795</guid><description>Unverified content difference detected at https://dpr.delaware.gov/boards/pharmacy/ on 2027-01-01T20:03:38+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
++++ current
+@@ -136,7 +136,7 @@
+ Make Text Size Bigger
+ Built by the
+ Government Information Center
+-©MMXXVI
++©MMXXVII
+ Delaware.gov
+ -
+ Hide state footer menu</description><pubDate>Fri, 01 Jan 2027 20:03:38 GMT</pubDate></item><item><title>[Potential source change] DE | SRC-WEB-DE</title><link>https://kathrynbowman.github.io/uksp-public-source-monitor/evidence/SRC-WEB-DE/412bbcfe9c39a2bac431c1d4.html</link><guid isPermaLink="false">uksp-SRC-WEB-DE-412bbcfe9c39a2bac431c1d4</guid><description>Unverified content difference detected at https://dpr.delaware.gov/boards/pharmacy/ on 2026-11-16T15:29:53+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous
 +++ current
 @@ -38,7 +38,6 @@
  Newsletters

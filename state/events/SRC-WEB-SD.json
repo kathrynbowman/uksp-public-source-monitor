@@ -1,5 +1,13 @@
 [
   {
+    "id": "1bb09d372d39168692261af3",
+    "observed_at": "2027-01-01T20:03:55+00:00",
+    "previous_sha256": "fbf36dd191b41f3fc8908b558259fdaed682dfeb1cb97eae985f4e599d57d598",
+    "current_sha256": "7346cac1635cc75eaee777474a977b18e93cea5002bfe5dd07cf39a1c8c600fd",
+    "diff": "--- previous\n+++ current\n@@ -57,7 +57,6 @@\n Governor's Office of Economic Development\n (13)\n Department of Health\n-(1)\n Department of Human Services\n Department of Labor and Regulation\n Department of Military",
+    "summary": "Unverified content difference detected at https://rules.sd.gov/ on 2027-01-01T20:03:55+00:00. Compare the official source before assigning legal effect. Difference excerpt: --- previous\n+++ current\n@@ -57,7 +57,6 @@\n Governor's Office of Economic Development\n (13)\n Department of Health\n-(1)\n Department of Human Services\n Department of Labor and Regulation\n Department of Military"
+  },
+  {
     "id": "a053265eecb65f0bce779036",
     "observed_at": "2026-12-04T20:59:39+00:00",
     "previous_sha256": "fb7dacb3a65da14d63adfd3cb882e9c7ad41c2371bd5b4ed805ef315c8500bdb",
